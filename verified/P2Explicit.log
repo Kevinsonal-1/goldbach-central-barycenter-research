@@ -1,0 +1,6 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=P2Explicit
+sha256=c495b2f7da9904e0dd3a46d1eeab36a13bc619f5d8a44de41d098c807c55d9e7
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Chen.explicit_two' depends on axioms: [propext, Classical.choice, Quot.sound]

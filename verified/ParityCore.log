@@ -1,0 +1,11 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=ParityCore
+sha256=544b9d1eecf26e83b60af6455e7921a897c2b39e2d49af3ff67db61fb30627d2
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Parity.split_composite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.sign_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.weighted_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.weighted_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.gap_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

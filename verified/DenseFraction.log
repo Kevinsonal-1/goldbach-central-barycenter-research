@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=DenseFraction
+sha256=4a60a287dda3f782e57b8462155d30f1f7f5fc127285a064fb425ce4cea00845
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.ShiftMatrix.Dense.fraction_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ShiftMatrix.Dense.fraction_rows' depends on axioms: [propext, Classical.choice, Quot.sound]

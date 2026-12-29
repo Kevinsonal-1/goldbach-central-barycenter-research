@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the exact Git commit used and the upstream mathematical sources."
+title: "Central Goldbach parents and two-point barycenters: partial Lean results"
+type: software
+authors:
+  - name: "Central Barycenter Research contributors"
+repository-code: "https://github.com/Kevinsonal-1/goldbach-central-barycenter-research"
+keywords:
+  - Goldbach conjecture
+  - central Goldbach pairs
+  - Chen sieve
+  - almost primes
+  - Liouville function
+  - Lean 4
+  - Mathlib
+  - L-goldbach-gn11-central-barycenter
+abstract: "Machine-checked partial theorems about central prime-pair barycenters. The universal all-prime conjecture remains open."

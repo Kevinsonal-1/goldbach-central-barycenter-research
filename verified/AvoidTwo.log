@@ -1,0 +1,12 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=AvoidTwo
+sha256=7ef9d52bd8adfe29cba98bec0e2ec1d26907237a5eec63ebfa5ea7705d9507e9
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.AvoidTwo.strikes_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.AvoidTwo.bad_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.AvoidTwo.cost_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.AvoidTwo.removal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.AvoidTwo.lost_allowance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.AvoidTwo.retained_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.AvoidTwo.rich_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

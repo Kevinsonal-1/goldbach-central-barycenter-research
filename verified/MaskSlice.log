@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=MaskSlice
+sha256=8b469c98e7f7863c63c59c6933e1a6a6aa43439d4afa5a95ffd0d573ed623d49
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.ShiftMatrix.inj_project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ShiftMatrix.slice_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

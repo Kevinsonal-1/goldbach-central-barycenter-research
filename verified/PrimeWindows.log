@@ -1,0 +1,13 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=PrimeWindows
+sha256=7470c59586c4cec12fbae79490cbe10bbea698633a9a5ed4e2f2080b4eecdb78
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.NearFour.low_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.NearFour.audience_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.NearFour.arc_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.NearFour.stock_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.NearFour.rows_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.NearFour.scale_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.NearFour.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.NearFour.windows' depends on axioms: [propext, Classical.choice, Quot.sound]

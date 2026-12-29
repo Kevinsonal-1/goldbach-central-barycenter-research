@@ -1,0 +1,21 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=Fourth6
+sha256=af481b0c81efa84f8ce376b34fa8ba177b6a48e5463016be1d01dca1ef25e397
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Ladder.density_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Ladder.next_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Ladder.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Ladder.arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Ladder.tally_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Ladder.scorer_lower6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Ladder.tally6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Ladder.row_cost6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Ladder.select6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Ladder.stage6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Ladder.board6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Ladder.weak6_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Ladder.few_exceptions6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Ladder.every_shift6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Ladder.within_two6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Ladder.relative6' depends on axioms: [propext, Classical.choice, Quot.sound]

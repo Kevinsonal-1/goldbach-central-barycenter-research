@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=ForestTail
+sha256=56294951692b82c44bcca10be2f4b25cebceffb5d8fe98464b6e4440ad0e49bb
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Forest.end_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Forest.realize' depends on axioms: [propext, Classical.choice, Quot.sound]

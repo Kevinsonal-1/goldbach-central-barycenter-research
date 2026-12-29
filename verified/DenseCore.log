@@ -1,0 +1,10 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=DenseCore
+sha256=21785a98fc3a4c490a4391bc5cdbb3667bbdeefed4c73635644c5257c63b2698
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.ShiftMatrix.Dense.square_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ShiftMatrix.Dense.bill_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ShiftMatrix.Dense.inj_project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ShiftMatrix.Dense.slice_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ShiftMatrix.Dense.shift_cost' depends on axioms: [propext, Classical.choice, Quot.sound]

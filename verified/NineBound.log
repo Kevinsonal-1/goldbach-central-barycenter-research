@@ -1,0 +1,6 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=NineBound
+sha256=0707c25db257e53d60c032de84d7c861aea3b502f29270b0e512aa0e8cff5014
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.RowEight.Nine.system_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

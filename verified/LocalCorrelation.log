@@ -1,0 +1,10 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=LocalCorrelation
+sha256=88fb59f3be6e7cb977a8ae076456e62c00251fe2db82c7e403f812fd98cba568
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Correlation.local_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.local_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.local_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.window_iff_dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.peak_window_iff_dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]

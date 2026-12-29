@@ -1,0 +1,6 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=ZeroPoint
+sha256=31aa586003174f38255c923ec0b1dc48c3f0f201a682799eae5f00b27b3bd3b0
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Transfer.zero_point' depends on axioms: [propext, Classical.choice, Quot.sound]

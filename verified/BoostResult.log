@@ -1,0 +1,11 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=BoostResult
+sha256=05c70a08fae0ef56e4f6175a4ba8ed824d4a8d231dc177bab15806c480b82bd5
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.RowEight.Boost.density_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowEight.Boost.rect_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowEight.Boost.cost_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowEight.Boost.power_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowEight.Boost.prime_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowEight.Boost.prime_rows' depends on axioms: [propext, Classical.choice, Quot.sound]

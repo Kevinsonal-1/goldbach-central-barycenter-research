@@ -1,0 +1,8 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=P2Statement
+sha256=01e56145feda52da5d2fe10019b128eac82eef3e8749578bda894bc7015ebe83
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Frequencies.Grid.input3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.P2.all_allowed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.P2.combine' depends on axioms: [propext, Classical.choice, Quot.sound]

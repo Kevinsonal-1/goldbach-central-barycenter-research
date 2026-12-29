@@ -1,0 +1,15 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=FourthBounded
+sha256=8fff518cf9cc356161cffdea25a675286a3b095bd83452c25e6434a268a23097
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Combine.split_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Combine.first_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Combine.second_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Combine.select_fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Combine.board_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Combine.weak_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Combine.few_exceptions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Combine.every_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Combine.within_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Combine.relative' depends on axioms: [propext, Classical.choice, Quot.sound]

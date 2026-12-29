@@ -1,0 +1,5 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=AnalyticNumberTheory.AnalyticTools.Summation.Abel
+sha256=4fb204e374a97d8ca4ec6e4fe976cccd0137e1fe0a8763a8bc3338457445bacf
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0

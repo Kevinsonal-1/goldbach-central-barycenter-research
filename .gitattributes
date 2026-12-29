@@ -1,0 +1,7 @@
+* -text
+*.lean diff
+*.md diff
+*.py diff
+*.log diff
+*.csv diff
+*.tsv diff

@@ -1,0 +1,16 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=MinorCorrelation
+sha256=461f2dc1b38ae8b49e76049293978d1937888d00a4b51cfca93f760ece2c076c
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Correlation.complex_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.wave_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.net_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.arc_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.arc_mesh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.major_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.mangoldt_of_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.dyadic_of_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.minor_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.minor_third' depends on axioms: [propext, Classical.choice, Quot.sound]

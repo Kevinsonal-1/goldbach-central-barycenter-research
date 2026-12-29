@@ -1,0 +1,27 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=Shadow
+sha256=193a5fa98200bd390f9335b13838c7da4f2150830c8e8c2edf05b620857e4e2c
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Shadow.pool_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Shadow.prepared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Shadow.chosen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Shadow.load_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Shadow.sparse_fence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Shadow.light_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Shadow.light_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Shadow.light_pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Shadow.nodes_light' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Shadow.all_changes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Shadow.powers_spaced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Shadow.spaced_allowed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Shadow.polynomial_allowed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Shadow.walk_track' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Shadow.from_fence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Shadow.sparse_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Shadow.forest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Shadow.near_every_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Shadow.programmed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Shadow.all_cones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Shadow.every_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Shadow.sparse_fixed_tube' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,26 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=Advantage
+sha256=027353d6ebb43a01f0793b42476f0c9fd4f2f9938177083f7acd53c2edc7bddb
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Advantage.power_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Advantage.reserve_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Advantage.reserve_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Advantage.within_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Advantage.within_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Advantage.within_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Advantage.progress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Advantage.identical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Advantage.cap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Advantage.safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Advantage.coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Advantage.victory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Advantage.wins_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Advantage.advantage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Advantage.near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Advantage.consecutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Advantage.growth_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Advantage.growth_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Advantage.unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Advantage.depth_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Advantage.depth_large' depends on axioms: [propext, Classical.choice, Quot.sound]

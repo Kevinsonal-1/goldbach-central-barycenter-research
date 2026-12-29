@@ -1,0 +1,5 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=AnalyticNumberTheory.AdditiveNumberTheory.GoldbachAsymptotic
+sha256=ee356128be9241f09543ccf122ab812c2ba0a20c661739505b38bf80e4cd7ce1
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0

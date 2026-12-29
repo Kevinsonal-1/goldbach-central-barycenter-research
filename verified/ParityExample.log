@@ -1,0 +1,10 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=ParityExample
+sha256=fc2f171c103781b8445d02a34e6a34f71ff231980daaaf7211f92a2c3562ca10
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Parity.parent_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.prime_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.composite_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.same_position' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.no_local_rule' depends on axioms: [propext, Classical.choice, Quot.sound]

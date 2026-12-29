@@ -1,0 +1,16 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=FourthPath
+sha256=5bcd12337b0c330d8d9b9d65014c7ece9130ba06cc322fd950ae28adb4483902
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Frequencies.gap_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.bucket_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.diag_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.diag_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.off_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.kernel_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.phase_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.chain_limit' depends on axioms: [propext, Classical.choice, Quot.sound]

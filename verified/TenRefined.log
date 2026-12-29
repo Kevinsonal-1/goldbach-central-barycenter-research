@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=TenRefined
+sha256=c33f342e4bb7e1cfd4e80b6369252e5f310031cceab597cc604887daa5866e1b
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.ShiftMatrix.Singular.power_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ShiftMatrix.Singular.cancel_power' depends on axioms: [propext, Classical.choice, Quot.sound]

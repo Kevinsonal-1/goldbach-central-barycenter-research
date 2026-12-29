@@ -1,0 +1,13 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=FourTest
+sha256=a29a259410524986ca1e2b491455dfac582c541881c76c6b7f1527e99c532604
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Quartet.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Quartet.squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Quartet.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Quartet.one_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Quartet.sieve_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Quartet.clip_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Quartet.gain_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Quartet.system_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

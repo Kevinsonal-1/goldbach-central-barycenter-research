@@ -1,0 +1,6 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=BoostLevels
+sha256=aef8346b6e43191cbc34b2f5bf3e21bf46751a89ba5315ebe1c66205d57c69b9
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.RowEight.Boost.high_levels' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=CubeBudget
+sha256=e6c3baf684f7a15be497b3be86f2c760a6d48eb5ca9e90414f98d482421b1f9c
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Transfer.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Transfer.power_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Transfer.level_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

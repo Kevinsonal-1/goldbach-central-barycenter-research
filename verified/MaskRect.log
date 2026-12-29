@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=MaskRect
+sha256=c0f2ee06418927d128cbc79824f9c087c492b601ca629092b7edc7421c5a8fba
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.ShiftMatrix.mask_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ShiftMatrix.masked_rectangles' depends on axioms: [propext, Classical.choice, Quot.sound]

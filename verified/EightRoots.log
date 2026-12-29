@@ -1,0 +1,19 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=EightRoots
+sha256=4c5481748b8403d0d2e71ef683efa36d0ca47a08ae95fe331344c0a484cf904b
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Fresh.affine' depends on axioms: [propext]
+'Barycenter.Fresh.grove_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.grove_ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.launch_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.launch_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.launch_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.exact_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.small_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.eight_of_nearby' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.all_windows_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.assigned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.initial_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.read_grove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.separate' depends on axioms: [propext, Classical.choice, Quot.sound]

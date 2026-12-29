@@ -1,0 +1,24 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=AbundantTwo
+sha256=5c8adcc4067920c5b8c1bf2c42fee6f9b931f032caf434f122d19833574ba69c
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.AbundantTwo.scale_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.AbundantTwo.compare_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.AbundantTwo.base_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.AbundantTwo.select_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.AbundantTwo.seat_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.AbundantTwo.seat_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.AbundantTwo.seat_shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.AbundantTwo.economic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.AbundantTwo.seat_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.AbundantTwo.many_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.AbundantTwo.abundance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.AbundantTwo.few_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.AbundantTwo.rich_shifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.AbundantTwo.rich_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.AbundantTwo.rich_relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.Grid.input3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.signal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.AbundantTwo.many_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.AbundantTwo.many_near' depends on axioms: [propext, Classical.choice, Quot.sound]

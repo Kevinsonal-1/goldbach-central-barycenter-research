@@ -1,0 +1,8 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=MaskLane
+sha256=588fb49d9b9d5dc67e6eae01baeca68bd460b03aefdeb1c91fffd139ec38ca0a
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.ShiftMatrix.lane_clean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ShiftMatrix.block_info' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ShiftMatrix.block_board' depends on axioms: [propext, Classical.choice, Quot.sound]

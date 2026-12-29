@@ -1,0 +1,5 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=AnalyticNumberTheory.PrimeDistribution.SiegelWalfiszRegion
+sha256=7667621168196ff129938e94e53ce9acda221ad10f0678685955f441522743b1
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0

@@ -1,0 +1,16 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=FourthCube
+sha256=75e92c706fc1e380b4bf01e22fc1bd68cb1a7f7d513692ba65fde367c93ab88e
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Cube.cancel_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Cube.shared_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Cube.cycle_saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Cube.mixed_saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Cube.prod_saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Cube.grouped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Cube.sieve_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Cube.expand_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Cube.box_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Cube.weighted_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Cube.total_discrepancy' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=RowClip
+sha256=176334459bd9d5b4719ebb19e31842b40ac4a0735bd4df0ae9e61598e93ef9e4
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.RowEight.clip_gain' depends on axioms: [propext, Classical.choice, Quot.sound]

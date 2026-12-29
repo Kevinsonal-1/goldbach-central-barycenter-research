@@ -1,0 +1,9 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=ScaledLift
+sha256=11f94c6e167741a2466833da62f3673f0080ac7f1d1f62da6ac78b21222974ed
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Correlation.largeLift_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.scaledLift_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.scaledLift_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.scaledLift_windows' depends on axioms: [propext, Classical.choice, Quot.sound]

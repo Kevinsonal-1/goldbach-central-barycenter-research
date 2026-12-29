@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=DenseResult
+sha256=838bbcecff506d31a3fda26ab65c4d779001a030359282469a12f9a48a70ec82
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.ShiftMatrix.Dense.retained_parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ShiftMatrix.Dense.simultaneous_rows' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=P2Collision
+sha256=bb41790f72d47c09f095df26c4d892b2e7f99992a58b93ea97dae0425804b9df
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.P2.collision_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

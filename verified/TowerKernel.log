@@ -1,0 +1,13 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=TowerKernel
+sha256=96827f5f53a6d42567d55cb4c6a4fde60e9bf6d5469892f66494305a7667b42f
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.TowerMoment.kernel_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.TowerMoment.avg_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.TowerMoment.boundProd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.TowerMoment.joint_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.TowerMoment.small_avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.TowerMoment.long_avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.TowerMoment.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.TowerMoment.count_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]

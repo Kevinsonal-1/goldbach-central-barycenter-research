@@ -1,0 +1,14 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=ChenSwitch
+sha256=870d8b93ed41c282e4632f95006babdb0b76d62ec57c725889982e095239341f
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Chen.detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.row_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.board_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.square_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.sw_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.sw_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.sw_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.switch_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

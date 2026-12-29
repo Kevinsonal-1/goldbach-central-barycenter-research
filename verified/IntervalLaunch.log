@@ -1,0 +1,18 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=IntervalLaunch
+sha256=2b7a66b8c81ff8732adba06d33604106786ccb7c077a500241cc97348ccede94
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.IntervalLaunch.seeds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.IntervalLaunch.label_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.IntervalLaunch.trouble_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.IntervalLaunch.fit_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.IntervalLaunch.seed_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.IntervalLaunch.both_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.IntervalLaunch.label_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.IntervalLaunch.screen_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.IntervalLaunch.shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.IntervalLaunch.mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.IntervalLaunch.launch_from_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.IntervalLaunch.concentrated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.IntervalLaunch.interval_launch' depends on axioms: [propext, Classical.choice, Quot.sound]

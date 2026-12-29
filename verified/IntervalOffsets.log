@@ -1,0 +1,16 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=IntervalOffsets
+sha256=90d2403c16ace58adf662fc94c1c74149ba58f7311d44bc826c21462626ee59f
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.IntervalLaunch.preferred_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.IntervalLaunch.profile_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.IntervalLaunch.preferred_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.IntervalLaunch.many_distances' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.IntervalLaunch.swap_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.IntervalLaunch.first_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.IntervalLaunch.second_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.IntervalLaunch.coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.IntervalLaunch.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.IntervalLaunch.cost_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.IntervalLaunch.many_per_parent' depends on axioms: [propext, Classical.choice, Quot.sound]

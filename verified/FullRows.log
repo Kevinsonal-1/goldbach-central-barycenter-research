@@ -1,0 +1,6 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=FullRows
+sha256=b60d818e94b25e32118527bb9422c75a4a84a9a042c1effa816ee6d55f7cf25b
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.DoubleRows.active_weight' depends on axioms: [propext, Classical.choice, Quot.sound]

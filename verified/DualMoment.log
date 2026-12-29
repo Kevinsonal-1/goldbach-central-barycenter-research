@@ -1,0 +1,8 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=DualMoment
+sha256=6395cef1dc18a0d66d3839b92c268d4a35be3fc9dea156de893e345a9498eb5b
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.DoubleRows.rowBill_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.DoubleRows.many_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.DoubleRows.active_row' depends on axioms: [propext, Classical.choice, Quot.sound]

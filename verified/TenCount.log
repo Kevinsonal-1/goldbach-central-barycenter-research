@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=TenCount
+sha256=57d221ab7d9784d8751b54465bab4865e979e5e5dc8b32bc4f6ef3c22ce24ad5
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.RowEight.Ten.cut_survives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowEight.Ten.ten_energy' depends on axioms: [propext, Classical.choice, Quot.sound]

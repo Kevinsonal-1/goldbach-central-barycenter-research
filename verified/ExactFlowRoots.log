@@ -1,0 +1,8 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=ExactFlowRoots
+sha256=e5721bc89dc6cda24eaace52448e973106ff97c3eee3e07f03c1675c006ee206
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.ExactFlow.typical_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ExactFlow.near_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ExactFlow.follow_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]

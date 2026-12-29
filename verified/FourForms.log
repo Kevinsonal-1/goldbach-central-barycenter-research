@@ -1,0 +1,8 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=FourForms
+sha256=b0bbf996528b9585c8f77c08988dcd6bcd4e6f449e44f9f7613ff41e23d655f5
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Quartet.checked_minors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Quartet.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Quartet.bump_off' depends on axioms: [propext, Classical.choice, Quot.sound]

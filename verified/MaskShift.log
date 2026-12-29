@@ -1,0 +1,6 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=MaskShift
+sha256=b75907e323e61d4ededd206432a7116bab9db080991cbdedb936309dbce365b8
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.ShiftMatrix.shift_cost' depends on axioms: [propext, Classical.choice, Quot.sound]

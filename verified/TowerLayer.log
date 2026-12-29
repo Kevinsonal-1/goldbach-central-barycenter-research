@@ -1,0 +1,11 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=TowerLayer
+sha256=94420e8f9bdf697d218b14ac3896d68b954458bf631458fae3a0b32f7ad7ea68
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Tower.two_named' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Tower.inherit_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Tower.inherit_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Tower.forbidden_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Tower.layer_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Tower.layer' depends on axioms: [propext, Classical.choice, Quot.sound]

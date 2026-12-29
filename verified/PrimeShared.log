@@ -1,0 +1,12 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=PrimeShared
+sha256=ff0bfb01773bfbb5c6f98ca58cd6472d8442142cebb44e3b8ee9d1bacb3d886a
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.NearFour.rejects_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.NearFour.taint_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.NearFour.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.NearFour.seats_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.NearFour.selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.NearFour.common_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.NearFour.budget_small' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,20 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=DisjointReplies
+sha256=33137b267f119805686c7bbbda70b80055d1fa16fc8c1b78e5627c6c05daa17d
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Replies.avoid_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Replies.quartet_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Replies.avoid_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Replies.find' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Replies.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Replies.schedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Replies.ticket_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Replies.ticket_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Replies.ticket_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Replies.choose_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Replies.reserve_grows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Replies.simultaneous_dispatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Replies.scheduled_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Replies.quartet_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Replies.all_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]

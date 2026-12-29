@@ -1,0 +1,10 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=ChenBoard2
+sha256=a402ff019d3594e4040fc1ebf249b0d6290b5019963f3f58fc426470a25e9aed
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Chen.loss_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.sw_standard_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.board2' depends on axioms: [propext, Classical.choice, Quot.sound]

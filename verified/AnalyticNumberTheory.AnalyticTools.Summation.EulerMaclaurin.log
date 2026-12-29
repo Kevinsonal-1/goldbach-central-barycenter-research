@@ -1,0 +1,5 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=AnalyticNumberTheory.AnalyticTools.Summation.EulerMaclaurin
+sha256=6cd5e6f9863accfb04e2c38a7dee1959667f60ce75926ee8d1ca8cbc03ee3d30
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0

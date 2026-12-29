@@ -1,0 +1,8 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=RowForms
+sha256=60cfe6e2f402a466eecddbf9a434c05fe4d6417f795e18b5e9f24d54898e88a8
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.RowEight.checked_minors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowEight.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowEight.bump_off' depends on axioms: [propext, Classical.choice, Quot.sound]

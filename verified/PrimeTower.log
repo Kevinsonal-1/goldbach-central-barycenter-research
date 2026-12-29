@@ -1,0 +1,12 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=PrimeTower
+sha256=aaae79cf6450ec76909a66ad71ddd63386d7774b70f0f0d88b26ab4c39571621
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Tower.track' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Tower.decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Tower.extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Tower.pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Tower.from_rough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Tower.allowance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Tower.extend_from_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,20 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=Pad
+sha256=411f8c3dd41c85b96ab80dbda98bf71517926c3978967efc32092e8f61393728
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Shadow.sparse_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Shadow.jump_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Shadow.branch_dist' depends on axioms: [propext, Quot.sound]
+'Barycenter.Shadow.finite_edits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Shadow.sparse_guarded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Shadow.quiet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Shadow.zone_healthy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Shadow.durable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Shadow.every_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Shadow.one_template' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Shadow.patch_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Shadow.patches_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Shadow.region' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Shadow.block_changes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Shadow.all_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]

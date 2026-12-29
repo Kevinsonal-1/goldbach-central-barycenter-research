@@ -1,0 +1,11 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=ParityMirror
+sha256=aa7f7ca53f1838f90e19aaba37d2c57a86752368ab218e82fb309a5e71748025
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Parity.reflected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.exact_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.mirror_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.lost_mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.mirror_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.mirror_symmetry' depends on axioms: [propext, Classical.choice, Quot.sound]

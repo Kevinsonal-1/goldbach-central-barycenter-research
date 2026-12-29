@@ -1,0 +1,10 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=PrimeExits
+sha256=3c2fd9f62368e66974dd4a9e37ee794a4fe035a517f4923b8c5acde4133b8980
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Tower.both_track' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Tower.named' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Tower.pool_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Tower.zero_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Tower.two_branches' depends on axioms: [propext, Classical.choice, Quot.sound]

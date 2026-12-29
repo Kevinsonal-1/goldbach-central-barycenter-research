@@ -1,0 +1,15 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=LocalPartners
+sha256=93700717fd0ba3950df2b151a2040c542e14801e6055abc26149cbc0fdf10cc2
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.PartnerCore.simultaneous_prune' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.PartnerCore.covered_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.PartnerCore.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.PartnerCore.requests_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.PartnerCore.request_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.PartnerCore.strip_info' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.PartnerCore.parallel_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.PartnerCore.short_partners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.PartnerCore.short_progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.PartnerCore.short_primes' depends on axioms: [propext, Classical.choice, Quot.sound]

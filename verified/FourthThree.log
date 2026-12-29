@@ -1,0 +1,33 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=FourthThree
+sha256=01c0771b28a8a8eeda11ded8c1a8eccb3938b581a0c949099639d6d0d47e7774
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Frequencies.Grid.moment_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.Grid.row_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.Grid.collect_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.Grid.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.Grid.selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.Grid.face_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.Grid.phase_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.Grid.reduce_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.Grid.near_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.Grid.shifted_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.Grid.face_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.Grid.link_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.Grid.link_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.Grid.packet_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.Grid.admit_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.Grid.flip_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.Grid.exact_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.Grid.main_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.Grid.merge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.Grid.merge_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.Grid.spectrum_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.Grid.average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.Grid.single_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.Grid.balance_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.Grid.square_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.Grid.fit_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.Grid.input3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.Grid.combined3' depends on axioms: [propext, Classical.choice, Quot.sound]

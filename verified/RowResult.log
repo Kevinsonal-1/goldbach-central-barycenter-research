@@ -1,0 +1,9 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=RowResult
+sha256=66e0d74a994bec310ca530bbd430b3928f9074640fb7e41acf06c28e2e0002a2
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.RowEight.bill_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowEight.rich_tags' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowEight.varying_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowEight.fixed_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=NineRows
+sha256=af5820f32394aa085435a9078ffc50e40bfb837476e2a831c301f98736169fd5
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.RowEight.Nine.failures_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowEight.Nine.not_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]

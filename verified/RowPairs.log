@@ -1,0 +1,6 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=RowPairs
+sha256=276b61afca6408af72efa8264f2b9cef2ca7f2a9e51128ed19ace6b273999b0c
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.RowEight.energy_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

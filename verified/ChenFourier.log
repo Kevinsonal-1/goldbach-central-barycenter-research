@@ -1,0 +1,19 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=ChenFourier
+sha256=74d3b7f95f7733e37481a1cc21af4495cbd1f11cf536ab9932bae9bf8933010d
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Chen.wide_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.get_wide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.stretch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.wide_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.long_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.lift_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.mixed_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.raised_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.totalP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.reflected_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.dominates_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.high_err' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.remain_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.price_board' depends on axioms: [propext, Classical.choice, Quot.sound]

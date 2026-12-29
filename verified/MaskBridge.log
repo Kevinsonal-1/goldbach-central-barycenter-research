@@ -1,0 +1,8 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=MaskBridge
+sha256=4f3bd716d5ca56e9c88df962a0e1e6c90da001b1a5122607a848c31ae4055c61
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.ShiftMatrix.bridge_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ShiftMatrix.wide_rectangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ShiftMatrix.cube_rectangles' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,26 @@
+262144 cases 144 threshold 129 exact 95 coarse 0 ready 0 Tmin 110 Pmin 28 E/T2 min median p95 max [0.294548, 0.397656, 0.591497, 0.6943]
+262146 cases 216 threshold 188 exact 100 coarse 0 ready 0 Tmin 94 Pmin 23 E/T2 min median p95 max [0.261859, 0.413321, 0.605942, 0.715211]
+262148 cases 240 threshold 195 exact 102 coarse 0 ready 0 Tmin 90 Pmin 20 E/T2 min median p95 max [0.283204, 0.439508, 0.617426, 0.749777]
+1048576 cases 144 threshold 133 exact 91 coarse 0 ready 0 Tmin 285 Pmin 78 E/T2 min median p95 max [0.328808, 0.393565, 0.556768, 0.688344]
+1048578 cases 216 threshold 199 exact 125 coarse 0 ready 0 Tmin 248 Pmin 64 E/T2 min median p95 max [0.301579, 0.39434, 0.56027, 0.602695]
+4194304 cases 144 threshold 143 exact 110 coarse 0 ready 0 Tmin 701 Pmin 170 E/T2 min median p95 max [0.322547, 0.36755, 0.51402, 0.570103]
+all cases 1104 threshold 987 exact 623 coarse 0 ready 0 Tmin 90 Pmin 20 E/T2 min median p95 max [0.261859, 0.398482, 0.585001, 0.749777]
+repeated 1104 / 1104 largest ratio (decimal display) 0.9557262931370761
+weighted passes 857 weighted repeated passes 1104
+weighted E/T^2 largest upper bound (decimal display) 0.6313156247862545
+weighted repeated largest ratio upper bound (decimal display) 0.9266263153120927
+width 2 threshold 263 / 288
+width 2 exact 185 / 288
+width 2 repeated 288 / 288
+width 2 weighted_pass 233 / 288
+width 2 weighted_repeated 288 / 288
+width 6 threshold 288 / 288
+width 6 exact 267 / 288
+width 6 repeated 288 / 288
+width 6 weighted_pass 286 / 288
+width 6 weighted_repeated 288 / 288
+e=0 cases 624 threshold 554 exact 310 coarse 0 ready 0 Tmin 90 Pmin 20 E/T2 min median p95 max [0.28758, 0.40945, 0.586293, 0.749777]
+e=1 cases 480 threshold 433 exact 313 coarse 0 ready 0 Tmin 111 Pmin 26 E/T2 min median p95 max [0.261859, 0.389817, 0.585001, 0.694499]
+m%3=0 cases 504 threshold 447 exact 260 coarse 0 ready 0 Tmin 94 Pmin 23 E/T2 min median p95 max [0.283204, 0.412471, 0.592319, 0.715211]
+m%3=1 cases 288 threshold 265 exact 213 coarse 0 ready 0 Tmin 90 Pmin 20 E/T2 min median p95 max [0.28758, 0.378839, 0.57436, 0.749777]
+m%3=2 cases 312 threshold 275 exact 150 coarse 0 ready 0 Tmin 110 Pmin 28 E/T2 min median p95 max [0.261859, 0.407265, 0.578754, 0.6943]

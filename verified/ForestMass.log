@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=ForestMass
+sha256=9a4ccac1391b933827f2486edbf1343cda017f751ad80877bb5f3f6094f77276
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Forest.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Forest.mass' depends on axioms: [propext, Classical.choice, Quot.sound]

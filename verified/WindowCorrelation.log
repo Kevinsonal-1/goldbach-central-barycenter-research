@@ -1,0 +1,29 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=WindowCorrelation
+sha256=dc94a943ffd82e728bc80bc46ef9a820478d1f982dbec295bb3756e75db7656d
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Correlation.mixed_cauchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.small_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.poly_rough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.plain_of_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.fourth_of_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.link_tone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.joint_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.union_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.discard_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.clear_clip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.no_gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.field_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.field_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.choose_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.small_parcel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.mutual_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.mutual_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.prime_of_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.fourth_of_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.peak_of_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.dyadic_of_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.fourth_iff_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.windows_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.windows_third' depends on axioms: [propext, Classical.choice, Quot.sound]

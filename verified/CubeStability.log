@@ -1,0 +1,6 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=CubeStability
+sha256=7020ca760d939fed1caaad7aa56b064063e63c3e0aac2b711256561bd9bb794b
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Transfer.cube_dev' depends on axioms: [propext, Classical.choice, Quot.sound]

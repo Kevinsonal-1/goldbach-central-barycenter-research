@@ -1,0 +1,10 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=ParityPoint
+sha256=4983ba5289de3f71c4a1ed1305972632308ac02449dd694184224527eb6c2483
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Parity.joint_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.child_of_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.child_iff_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.claim_of_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.claim_iff_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

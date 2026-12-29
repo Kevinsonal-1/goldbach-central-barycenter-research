@@ -1,0 +1,11 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=TowerDistribution
+sha256=a0faef9fb7d6490f1c23a37383bca4cbb1972a8fea510c70842954d33a6d57f8
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.TowerMoment.shift_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.TowerMoment.plain_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.TowerMoment.on_progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.TowerMoment.removed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.TowerMoment.joint_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.TowerMoment.distribution' depends on axioms: [propext, Classical.choice, Quot.sound]

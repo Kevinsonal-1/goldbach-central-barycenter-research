@@ -1,0 +1,8 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=MaskIncoming
+sha256=80e2e29358ae5f3a932c5cea15c5fa46601bc4581ff05a9baf1bdb61e5472f05
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.ShiftMatrix.incoming_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ShiftMatrix.enough_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ShiftMatrix.many_choices' depends on axioms: [propext, Classical.choice, Quot.sound]

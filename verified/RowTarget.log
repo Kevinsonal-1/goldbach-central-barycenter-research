@@ -1,0 +1,8 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=RowTarget
+sha256=d899a5d5db899c87f4d92ec0e2d6b4bcfaec89785581792987a64d0c5201f947
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.RowEight.tags_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowEight.tag_info' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowEight.tag_gap' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=FourRows
+sha256=74c7f59672c3cc646d831eab977cf43a39363c06d271681a3112aab43688df06
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Quartet.row_square' depends on axioms: [propext, Classical.choice, Quot.sound]

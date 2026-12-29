@@ -1,0 +1,8 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=RowRich
+sha256=cd2cf744319fd8dd625b8ec2437a5941b20257696f051fb16a9c512e09a6add9
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.RowEight.ample_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowEight.ample_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowEight.ample_large' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=RowMany
+sha256=4c04df5513580db11af7168b2d7830c81236d58f327cfb7fe37af42db746cfb0
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.RowEight.win_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowEight.winners_many' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=TenRows
+sha256=890c229e2db854c8bc9a379c87316d0a89c72d8176388bb098ad23e5fb665c5c
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.ShiftMatrix.Ten.cost_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ShiftMatrix.dual_position' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ShiftMatrix.ten_choices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ShiftMatrix.ten_of_rectangles' depends on axioms: [propext, Classical.choice, Quot.sound]

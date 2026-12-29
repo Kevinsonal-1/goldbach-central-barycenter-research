@@ -1,0 +1,5 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=AnalyticNumberTheory.AnalyticTools.EntireFunctions.Order
+sha256=e7ff7bcd3eeb11b4a229089e0ee8b3c8ac9b8538892f16cbb1c801fc141e7286
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0

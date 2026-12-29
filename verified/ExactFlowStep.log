@@ -1,0 +1,8 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=ExactFlowStep
+sha256=32890a70552ed4b2ef246c94ff693e4ae526fb6d58117f832816f47830e70f97
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.ExactFlow.supply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ExactFlow.offers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ExactFlow.step' depends on axioms: [propext, Classical.choice, Quot.sound]

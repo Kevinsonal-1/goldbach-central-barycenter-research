@@ -1,0 +1,5 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=AnalyticNumberTheory.AdditiveNumberTheory.GoldbachBinaryMinorArcs
+sha256=4b0490352dbede488ef35d831628fed42cc3749cfe4ae9949b6bae1f6194958c
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0

@@ -1,0 +1,14 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=PlainCorrelation
+sha256=cfb617209c8b92cea7ecdb27530bcb29256749f259bc3add19f360dab4c89d0e
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Correlation.conv_either' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.interval_either' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.minor_either' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.partial_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.weighted_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.prime_of_plain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.dyadic_of_plain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.plain_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.plain_third' depends on axioms: [propext, Classical.choice, Quot.sound]

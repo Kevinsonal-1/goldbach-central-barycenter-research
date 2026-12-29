@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=ParityBalance
+sha256=9b71add9bfe55b2dc0beed8e39fc5efa371621c676ec683f77a605bc49cc95ea
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Parity.weighted_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.many_balanced' depends on axioms: [propext, Classical.choice, Quot.sound]

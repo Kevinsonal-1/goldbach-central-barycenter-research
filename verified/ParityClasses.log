@@ -1,0 +1,8 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=ParityClasses
+sha256=7045b7726a80628f2196d43e2bab7c19c57d54d8bcf819bfe9dd0f9e4a04c0a1
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Parity.one_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.semi_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.prime_plus_semi' depends on axioms: [propext, Classical.choice, Quot.sound]

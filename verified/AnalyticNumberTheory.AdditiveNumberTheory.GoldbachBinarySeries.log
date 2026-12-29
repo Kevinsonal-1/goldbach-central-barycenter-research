@@ -1,0 +1,5 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=AnalyticNumberTheory.AdditiveNumberTheory.GoldbachBinarySeries
+sha256=779c96f547415fd0414a69ce0472372acdea90efe4d28cd5bc9eae9f459806dd
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0

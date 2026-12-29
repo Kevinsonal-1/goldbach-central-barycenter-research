@@ -1,0 +1,9 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=TowerBridge
+sha256=3e44c92ec4cc56a87d6b714f5f7145efed40c74f6425b8d2efb89eae161683f5
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Tower.to_rough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Tower.rough_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Tower.extend_from_sieve_counted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Tower.two_branches_counted' depends on axioms: [propext, Classical.choice, Quot.sound]

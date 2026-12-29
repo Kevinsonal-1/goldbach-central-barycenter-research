@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=ParityAbel
+sha256=6c5e415b3ec8576abbcb42bfa1dc53d1f9392c546593e6b82cf29686f8113409
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Parity.tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.abel_window' depends on axioms: [propext, Classical.choice, Quot.sound]

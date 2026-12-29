@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=DualWitness
+sha256=3fbf69058fbb51d2f32e863de91c7d8279bd4c473c3ae032f1a12e03d4912978
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.DoubleRows.rigid_info' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.DoubleRows.frequent_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]

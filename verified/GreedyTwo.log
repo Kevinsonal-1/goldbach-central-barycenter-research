@@ -1,0 +1,8 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=GreedyTwo
+sha256=434002ccc595616d2c13480e42ee1fb22259e0b10b8a198aade8e2f87bb33343
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.AvoidTwo.greedy_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.AvoidTwo.greedy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.AvoidTwo.greedy_repeat' depends on axioms: [propext, Classical.choice, Quot.sound]

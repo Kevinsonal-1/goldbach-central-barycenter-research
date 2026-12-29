@@ -1,0 +1,11 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=P2Certified
+sha256=4de0203ff79f477cfe2071c669a925718a58010283cdace954cdd0150f5e32fb
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Chen.signal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.Grid.input3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.combined2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.AbundantTwo.many_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.AbundantTwo.many_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.P2.certified' depends on axioms: [propext, Classical.choice, Quot.sound]

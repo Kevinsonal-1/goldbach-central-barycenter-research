@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=MaskInterval
+sha256=1ea6a386a2778aaac625202d025b4938ec9828797b180aa7d9b154c6fdfec721
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.ShiftMatrix.interval_rectangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ShiftMatrix.interval_prime_rows' depends on axioms: [propext, Classical.choice, Quot.sound]

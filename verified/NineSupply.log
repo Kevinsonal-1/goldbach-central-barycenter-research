@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=NineSupply
+sha256=67ed1d5dcce390c101813e3a89a16a98ca11b3495a8bbde718d62a47524f945d
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.RowEight.Nine.lots_of_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowEight.Nine.many_parents' depends on axioms: [propext, Classical.choice, Quot.sound]

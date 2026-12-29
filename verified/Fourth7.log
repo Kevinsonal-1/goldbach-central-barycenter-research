@@ -1,0 +1,18 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=Fourth7
+sha256=34b0d97a19c052de9d3a663fdd4fcb5c258d0f9689dd95ec6d729b24dd9834ad
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Seven.all_levels7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Seven.band_mass7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Seven.scorer_lower7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Seven.tally7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Seven.row_cost7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Seven.select7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Seven.stage7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Seven.board7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Seven.weak7_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Seven.few_exceptions7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Seven.every_shift7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Seven.within_two7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Seven.relative7' depends on axioms: [propext, Classical.choice, Quot.sound]

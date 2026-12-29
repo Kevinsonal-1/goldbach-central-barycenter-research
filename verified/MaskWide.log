@@ -1,0 +1,8 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=MaskWide
+sha256=f641ff3799bdf0e632702b06765a85d1e31b8e947d5849d71b63071d0a944c01
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.ShiftMatrix.wide_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ShiftMatrix.wide_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ShiftMatrix.wide_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]

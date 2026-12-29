@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=MaskPower
+sha256=5f8b234436e7dfbb0b8e4a52c7785a687d61194448f4614f81883c0e024ff398
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.ShiftMatrix.power_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ShiftMatrix.cancel_power' depends on axioms: [propext, Classical.choice, Quot.sound]

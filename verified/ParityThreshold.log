@@ -1,0 +1,9 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=ParityThreshold
+sha256=fdce7458db0ce3f460170962b37b4ff811d845973d0e11fa1fcd5908f8d2f25a
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Parity.harmonic_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.diagonal_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.sparse_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.conditional_many' depends on axioms: [propext, Classical.choice, Quot.sound]

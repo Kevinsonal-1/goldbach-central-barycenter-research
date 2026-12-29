@@ -1,0 +1,13 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=PrimeNeighbors
+sha256=cf2096c05c27583f265a9ed24fe235105812bb73ffab59b636268649c73735cd
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.NearFour.degree_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.NearFour.rect_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.NearFour.block_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.NearFour.rare_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.NearFour.few_missed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.NearFour.link_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.NearFour.child_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.NearFour.near_four' depends on axioms: [propext, Classical.choice, Quot.sound]

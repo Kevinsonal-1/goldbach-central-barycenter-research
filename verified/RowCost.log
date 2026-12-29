@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=RowCost
+sha256=3d525dab0e858411a4cd302840a749ef3880f64c1e46633f31d6e8b2e259768f
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.RowEight.one_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowEight.sieve_count' depends on axioms: [propext, Classical.choice, Quot.sound]

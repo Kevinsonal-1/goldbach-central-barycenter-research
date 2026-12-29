@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=NineCount
+sha256=ecea7d60054a0b9aecb1c1a878fa8a03e20a23844090b5683f7db7415eb6d3c0
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.RowEight.Nine.cut_survives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowEight.Nine.nine_energy' depends on axioms: [propext, Classical.choice, Quot.sound]

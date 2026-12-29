@@ -1,0 +1,17 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=ThirdTransfer
+sha256=cbf7094d35574b64d669d3f30652c32a1762b1e2c395d6095e74bea6b92e268b
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Five.total_square3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Five.short_square3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Five.tally3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Five.row_cost3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Five.select3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Five.stage3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Five.board3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Five.weak3_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Five.few_exceptions3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Five.every_shift3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Five.within_two3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Five.relative3' depends on axioms: [propext, Classical.choice, Quot.sound]

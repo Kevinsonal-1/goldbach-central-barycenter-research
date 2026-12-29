@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=RowRaw
+sha256=d1a8d60b73b343a28d0ddd2be202d7f6077abcc1b6e99460a1c56cb4d6d3ffcc
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.RowEight.mass_any' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowEight.heads_labels' depends on axioms: [propext, Classical.choice, Quot.sound]

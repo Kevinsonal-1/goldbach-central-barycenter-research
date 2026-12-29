@@ -1,0 +1,6 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=BiasDensity
+sha256=7889160793744a63f3352a1f88ed110065d93be4f0792c83edcfb754002ef2fe
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Bias.cells_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]

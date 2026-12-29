@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=TenPower
+sha256=f52b0ed104ae57401ac7f101d3e58ed329667733ba2fe19b6e14e3729ae782c6
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.ShiftMatrix.Ten.power_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ShiftMatrix.Ten.cancel_power' depends on axioms: [propext, Classical.choice, Quot.sound]

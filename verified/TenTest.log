@@ -1,0 +1,8 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=TenTest
+sha256=c687e6d36c84f3dc62c153df6e5edd04c7046f3ecf8205817de122ea878e26a3
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.RowEight.Ten.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowEight.Ten.squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowEight.Ten.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]

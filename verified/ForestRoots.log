@@ -1,0 +1,8 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=ForestRoots
+sha256=570076f1847c2a6c564945b79bd58fba24020da0f6b4abf3782e1a089b16340e
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Forest.either_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Forest.all_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Forest.from_interval_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]

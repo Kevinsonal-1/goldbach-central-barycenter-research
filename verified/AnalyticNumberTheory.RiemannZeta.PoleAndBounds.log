@@ -1,0 +1,5 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=AnalyticNumberTheory.RiemannZeta.PoleAndBounds
+sha256=b934ef86691169d73adfaddf6c5c59aa787a7d59c4141d72c130de9f1ca03837
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0

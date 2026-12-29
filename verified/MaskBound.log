@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=MaskBound
+sha256=a4627f86d157b014092d7e32d1db306f06aa8051555fccdbe524f03505fa3ef1
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.ShiftMatrix.one_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ShiftMatrix.cube_score' depends on axioms: [propext, Classical.choice, Quot.sound]

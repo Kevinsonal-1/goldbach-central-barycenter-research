@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=RowLocal
+sha256=9c75aa78c5cd9c9604b30b36f2e626cb9b68c57f77dc98b84fb68353d7d5beed
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.RowEight.center_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowEight.center_diag' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=MaskBase
+sha256=1e08d8a201a2f9864188e214edcd243c4e2f78dd9b9512a52d6139be495bdaa8
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.ShiftMatrix.abundant_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ShiftMatrix.binary_holes' depends on axioms: [propext, Classical.choice, Quot.sound]

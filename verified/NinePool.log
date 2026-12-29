@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=NinePool
+sha256=616dd522533ba03d38898b38696eff315ab5f88aff1b051c2073ebd38b730d70
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.RowEight.Nine.fibers_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowEight.Nine.primes_many' depends on axioms: [propext, Classical.choice, Quot.sound]

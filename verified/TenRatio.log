@@ -1,0 +1,9 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=TenRatio
+sha256=4a2f87a3306cef4058dd2a342c01936a9833959fbaf13303b7332d29f6218aab
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.ShiftMatrix.Singular.cost_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ShiftMatrix.ratio_of_rectangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ShiftMatrix.windows_ratio_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ShiftMatrix.interval_ratio_rows' depends on axioms: [propext, Classical.choice, Quot.sound]

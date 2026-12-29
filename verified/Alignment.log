@@ -1,0 +1,23 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=Alignment
+sha256=c686cfebca3b906fccc9f15042d9edb8f0ef1e06f5593480f4f0cb40235cc5f1
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Alignment.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Alignment.slack_pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Alignment.slack_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Alignment.state_slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Alignment.state_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Alignment.state_contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Alignment.open_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Alignment.hit_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Alignment.guide_accuracy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Alignment.allowance_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Alignment.guide_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Alignment.aligned_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Alignment.all_targets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Alignment.every_even_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Alignment.nonanticipating' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Alignment.first_allowed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Alignment.exact_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Alignment.shadow_near' depends on axioms: [propext, Classical.choice, Quot.sound]

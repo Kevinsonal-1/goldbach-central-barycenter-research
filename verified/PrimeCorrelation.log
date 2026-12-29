@@ -1,0 +1,22 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=PrimeCorrelation
+sha256=8e1d86103ade6e58e9029a031e67ca312163f0870d9cc08bc56629ab6988e4e8
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Correlation.progress_wave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.screen_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.waste_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.lump_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.debris_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.light_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.minor_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.sum_typeI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.choose_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.short_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.rough_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.rough_minor_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.gap_from_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.mangoldt_of_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.dyadic_of_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.prime_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.prime_third' depends on axioms: [propext, Classical.choice, Quot.sound]

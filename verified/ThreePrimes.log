@@ -1,0 +1,14 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=ThreePrimes
+sha256=40f52603b00e75a34a00100ca6e5465a48da47c0a787c38066d5b19b22707bf1
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Triple.compare_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Triple.population' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Triple.few_per_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Triple.pick_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Triple.three_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Triple.few_missed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Triple.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Triple.near_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Triple.actual_exceptions' depends on axioms: [propext, Classical.choice, Quot.sound]

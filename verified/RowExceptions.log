@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=RowExceptions
+sha256=ed405ba1fd7676a877d20124bab360a70f1d34edb223b28c9d9691dd07114bb9
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.RowEight.miss_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowEight.rich_both' depends on axioms: [propext, Classical.choice, Quot.sound]

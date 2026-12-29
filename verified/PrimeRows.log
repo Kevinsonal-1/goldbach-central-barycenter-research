@@ -1,0 +1,12 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=PrimeRows
+sha256=4860e213c30389a196ea826448c87dbba2c8ef89eacf59954c9ee50fd282535d
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.RowsPrime.near_mesh' depends on axioms: [propext, Quot.sound]
+'Barycenter.RowsPrime.miss_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowsPrime.locate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowsPrime.few_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowsPrime.uniform_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowsPrime.both_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowsPrime.central_rows' depends on axioms: [propext, Classical.choice, Quot.sound]

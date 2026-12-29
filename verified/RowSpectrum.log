@@ -1,0 +1,12 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=RowSpectrum
+sha256=151ac3e80de7b586b94aef4859a06d28cb5c5960948215af30832bc237640fdf
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.RowSpectrum.pair_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowSpectrum.spectrum_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowSpectrum.buck_wins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowSpectrum.raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowSpectrum.spectrum_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowSpectrum.sparse_bias' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Diagonal.strict_families' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,18 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=P2Rows
+sha256=c17d59087f90913756691bcb57d6e0638b43e7a8f072b2ac4860f3e389cabf10
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.P2Rows.parents_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.P2Rows.primes_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.P2Rows.sparse_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.P2Rows.sparse_cols' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.P2Rows.row_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.P2Rows.col_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.P2Rows.ample_vertices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.P2Rows.common_partners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.P2Rows.sparse_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.P2Rows.certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.P2Rows.dense_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.P2Rows.robust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.P2Rows.packing' depends on axioms: [propext, Classical.choice, Quot.sound]

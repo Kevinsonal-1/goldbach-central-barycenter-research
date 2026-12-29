@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=MaskReject
+sha256=ed2cf5392c3b8d16eda7d45c1dd0811857987093da8f2130be8b8428787293aa
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.ShiftMatrix.reject_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ShiftMatrix.obstacle_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,10 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=ParityWeight
+sha256=984303b4fff9d6b740db3c7eee82cff57ebc66c60dfbd0a2200e701d234a3d3a
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Parity.cofactor_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.weight_info' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.cofactor_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.cofactor_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.cofactor_small' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,11 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=TowerMoment
+sha256=e6fa360ce708764d49a39b8bc9aeb0a6fe6884165cdf793ce793adceb16a122c
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.TowerMoment.moment_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.TowerMoment.moment_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.TowerMoment.of_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.TowerMoment.small_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.TowerMoment.long_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.TowerMoment.mass' depends on axioms: [propext, Classical.choice, Quot.sound]

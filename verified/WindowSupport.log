@@ -1,0 +1,6 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=WindowSupport
+sha256=0edcc8b388611ef5ca16f774191a7717dd26430d9abdaf74a04e8d2fdc70ab65
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Transfer.local_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]

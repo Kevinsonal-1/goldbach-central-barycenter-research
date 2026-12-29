@@ -1,0 +1,8 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=ParityCount
+sha256=a806ee6babc20d6c7cc7773728fd054f99b2be7d4b06ce80b6e2aa7fe9a90f57
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Parity.count_of_saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.many_conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.near_conditional' depends on axioms: [propext, Classical.choice, Quot.sound]

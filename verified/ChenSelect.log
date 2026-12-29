@@ -1,0 +1,11 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=ChenSelect
+sha256=70534e0a750dbba52ce0ea9d2489b97c6b58effad65c92dd12efa17819d1ed65
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Chen.select_sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.weak2_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.few_exceptions2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.every_shift2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.within_two2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.relative2' depends on axioms: [propext, Classical.choice, Quot.sound]

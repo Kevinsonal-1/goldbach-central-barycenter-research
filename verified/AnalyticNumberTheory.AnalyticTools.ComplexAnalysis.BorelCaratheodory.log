@@ -1,0 +1,5 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.BorelCaratheodory
+sha256=39d24fefb052e5b18dcced2737c04cd874d46893c3b9c994320e9f9b2f6abb24
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0

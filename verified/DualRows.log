@@ -1,0 +1,11 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=DualRows
+sha256=faf432efc88bfd6dfd40e66a783ce375fc57ec3c3a7677036c6e275b80db7741
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Overlap.c0_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Overlap.c1_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Overlap.rate_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.DoubleRows.rowBill_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.DoubleRows.rigid_info' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.DoubleRows.positive_rows' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,27 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=ExactOrder
+sha256=1b40fbed25cf74753608994cd967137f3e1f2f6f4c4d4c0a98bcdfdda5cc2fcf
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.MTBox.shifted_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.MTBox.average_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Sextet.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Sextet.squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Sextet.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Sextet.one_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Sextet.sieve_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Sextet.clip_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Sextet.gain_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Sextet.system_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Sextet.checked_minors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Sextet.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Sextet.bump_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Sextet.sampler_centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Sextet.avoid_stack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Sextet.high_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Sextet.total_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Sextet.tail_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Sextet.tail_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Sextet.typical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Sextet.picked_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Sextet.order_of_magnitude' depends on axioms: [propext, Classical.choice, Quot.sound]

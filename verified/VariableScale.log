@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=VariableScale
+sha256=d281a738d63077a93d717400723d3a2a62e3c488640b379a69d9dd993c0e5964
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Transfer.short_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Transfer.extract' depends on axioms: [propext, Classical.choice, Quot.sound]

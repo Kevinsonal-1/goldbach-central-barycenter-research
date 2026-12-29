@@ -1,0 +1,13 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=PrimeIntervals
+sha256=e6d73b5aaa145f919dfe54e73d6a8af5d9613bc82fd18e4103d2524f5a139357
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.RowSpectrum.rare_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowSpectrum.long_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowSpectrum.lost_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowSpectrum.popular_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowSpectrum.within' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowSpectrum.short_families' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowSpectrum.loaded_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowSpectrum.interval_rows' depends on axioms: [propext, Classical.choice, Quot.sound]

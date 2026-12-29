@@ -1,0 +1,5 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=AnalyticNumberTheory.PrimeDistribution.Chebyshev
+sha256=7696b0f5d6fbcc93cfd8eff4683acb0cb9e4e1e67d34f400264ca1729be8f5a7
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0

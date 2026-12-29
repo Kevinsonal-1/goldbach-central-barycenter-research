@@ -1,0 +1,5 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=AnalyticNumberTheory.DirichletSeries.VerticalOrder
+sha256=e740deb9940769bdc94a63446a49b295486ac44d2c19d8915f54fe6a1f0d7c9f
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0

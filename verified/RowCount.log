@@ -1,0 +1,6 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=RowCount
+sha256=fb91e35e52ca61363096484f55d5919448754c7a4b6a7590fea96566513eb03a
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.RowEight.avoid_stack' depends on axioms: [propext, Classical.choice, Quot.sound]

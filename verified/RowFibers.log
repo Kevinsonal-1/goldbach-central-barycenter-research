@@ -1,0 +1,6 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=RowFibers
+sha256=b31cdcf4ae82863fd690e6c91220cd65d270bad32eab6d5a6b79b837cd855067
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.RowEight.mass_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

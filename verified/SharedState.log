@@ -1,0 +1,9 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=SharedState
+sha256=333c185d5466d0046157abee3f92e67810c255604e68a4ca73de052c42053109
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Forest.jointState_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Forest.jointState_contains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Forest.start_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Forest.shared' depends on axioms: [propext, Classical.choice, Quot.sound]

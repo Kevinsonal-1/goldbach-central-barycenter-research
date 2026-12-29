@@ -1,0 +1,13 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=ParityAxis
+sha256=8e86b395ff0a390f6dd9630d89962625ec05be759df9976c71b95359d068bf18
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Parity.short_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.coincident' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.axis_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.axis_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.exact_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.diagonal_child' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.conditional_class' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,20 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=FourthCross
+sha256=0d2a033b50ff7058ccf5eafe0d4916627a14815a1b8f2a20259555edb911a057
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Frequencies.profile_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.avg_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.bound_avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.slice_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.harmonics_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.harmonics_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.harmonics_red' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.compact_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.eventual_effective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.chain_est' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.short_avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.cross_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.weighted_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.total_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Frequencies.short_cross' depends on axioms: [propext, Classical.choice, Quot.sound]

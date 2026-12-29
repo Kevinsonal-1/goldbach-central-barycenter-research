@@ -1,0 +1,8 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=LargeLift
+sha256=3965ea472a1786fbe887e4e3f5e672ef5f8fc122c8d3aefda42eba39b5e48928
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Correlation.largeLift_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.largeLift_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.largeLift_windows' depends on axioms: [propext, Classical.choice, Quot.sound]

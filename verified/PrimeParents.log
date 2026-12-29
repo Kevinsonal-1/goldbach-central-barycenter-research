@@ -1,0 +1,16 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=PrimeParents
+sha256=2f27b1070d1519ef5eef682571d4d203e4c7720ad537be47af0c77d6da3c47b1
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.RowsPrime.sw_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowsPrime.line_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowsPrime.parent_mesh' depends on axioms: [propext, Quot.sound]
+'Barycenter.RowsPrime.sparse_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowsPrime.active_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowsPrime.few_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowsPrime.plant_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowsPrime.choose_key' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowsPrime.parent_supply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowsPrime.both_lost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowsPrime.parent_rows' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=CorrectedWindows
+sha256=2c335ebb30902c1bba529aa02f8383b6e8d9eb4bd0925f38e9b1fe094cb5ef53
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Transfer.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Transfer.of_windows' depends on axioms: [propext, Classical.choice, Quot.sound]

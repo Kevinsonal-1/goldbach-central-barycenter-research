@@ -1,0 +1,10 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=TowerSieve
+sha256=4720da9336b95ba693d3afb3fe683848d3f44e8fc3d83e350acd27d8818d4333
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.TowerMoment.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.TowerMoment.orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.TowerMoment.second_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.TowerMoment.gain_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.TowerMoment.filtered_upper' depends on axioms: [propext, Classical.choice, Quot.sound]

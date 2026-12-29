@@ -1,0 +1,2552 @@
+{
+  "AnalyticNumberTheory.AnalyticTools.QuadraticEulerFactors": {
+    "file": "AnalyticNumberTheory/AnalyticTools/QuadraticEulerFactors.lean",
+    "origin": "barycenter/antsrc/AnalyticNumberTheory/AnalyticTools/QuadraticEulerFactors.lean",
+    "sha256": "76d3c7bccb47436b3b191883a43caddc4b1aef7865e335d92dbe6db786160c23",
+    "deps": []
+  },
+  "AnalyticNumberTheory.AdditiveNumberTheory.CircleMethod": {
+    "file": "AnalyticNumberTheory/AdditiveNumberTheory/CircleMethod.lean",
+    "origin": "barycenter/antsrc/AnalyticNumberTheory/AdditiveNumberTheory/CircleMethod.lean",
+    "sha256": "cbe15e6e2e2a1669760635973a282efcd8c2eb7340ecd4c27b8829c535006ed8",
+    "deps": []
+  },
+  "AnalyticNumberTheory.AnalyticTools.Gamma.InfiniteProducts": {
+    "file": "AnalyticNumberTheory/AnalyticTools/Gamma/InfiniteProducts.lean",
+    "origin": "barycenter/antsrc/AnalyticNumberTheory/AnalyticTools/Gamma/InfiniteProducts.lean",
+    "sha256": "0ddd1e935ad7bb7ec06a53ce2fed8a93bf69ec5b4d564951e9d471c7bf7c7432",
+    "deps": []
+  },
+  "AnalyticNumberTheory.DirichletLFunctions.GaussSums": {
+    "file": "AnalyticNumberTheory/DirichletLFunctions/GaussSums.lean",
+    "origin": "barycenter/antsrc/AnalyticNumberTheory/DirichletLFunctions/GaussSums.lean",
+    "sha256": "26b7b5cba35d66bc73226c9a6996544ad026bce23dabb336c589aa784bb64dfc",
+    "deps": []
+  },
+  "AnalyticNumberTheory.AnalyticTools.Summation.DivisorSums": {
+    "file": "AnalyticNumberTheory/AnalyticTools/Summation/DivisorSums.lean",
+    "origin": "barycenter/antsrc/AnalyticNumberTheory/AnalyticTools/Summation/DivisorSums.lean",
+    "sha256": "7a78391252942644b829c60f2ab27e320dbf71ef9e6160a6f0ecbc38328be940",
+    "deps": []
+  },
+  "AnalyticNumberTheory.AnalyticTools.Summation.Abel": {
+    "file": "AnalyticNumberTheory/AnalyticTools/Summation/Abel.lean",
+    "origin": "barycenter/antsrc/AnalyticNumberTheory/AnalyticTools/Summation/Abel.lean",
+    "sha256": "4fb204e374a97d8ca4ec6e4fe976cccd0137e1fe0a8763a8bc3338457445bacf",
+    "deps": []
+  },
+  "AnalyticNumberTheory.AnalyticTools.Summation.EulerMaclaurin": {
+    "file": "AnalyticNumberTheory/AnalyticTools/Summation/EulerMaclaurin.lean",
+    "origin": "barycenter/antsrc/AnalyticNumberTheory/AnalyticTools/Summation/EulerMaclaurin.lean",
+    "sha256": "6cd5e6f9863accfb04e2c38a7dee1959667f60ce75926ee8d1ca8cbc03ee3d30",
+    "deps": []
+  },
+  "AnalyticNumberTheory.PrimeDistribution.Chebyshev": {
+    "file": "AnalyticNumberTheory/PrimeDistribution/Chebyshev.lean",
+    "origin": "barycenter/antsrc/AnalyticNumberTheory/PrimeDistribution/Chebyshev.lean",
+    "sha256": "7696b0f5d6fbcc93cfd8eff4683acb0cb9e4e1e67d34f400264ca1729be8f5a7",
+    "deps": [
+      "AnalyticNumberTheory.AnalyticTools.Summation.Abel",
+      "AnalyticNumberTheory.AnalyticTools.Summation.EulerMaclaurin"
+    ]
+  },
+  "AnalyticNumberTheory.ExponentialSums.VaughanIdentity": {
+    "file": "AnalyticNumberTheory/ExponentialSums/VaughanIdentity.lean",
+    "origin": "barycenter/antsrc/AnalyticNumberTheory/ExponentialSums/VaughanIdentity.lean",
+    "sha256": "06815af0263ed8baaa62020c808dbf90e2387b4a14cb002af5a32263d0303247",
+    "deps": [
+      "AnalyticNumberTheory.AnalyticTools.Summation.DivisorSums",
+      "AnalyticNumberTheory.AnalyticTools.Summation.Abel",
+      "AnalyticNumberTheory.PrimeDistribution.Chebyshev"
+    ]
+  },
+  "AnalyticNumberTheory.DirichletSeries.Convergence": {
+    "file": "AnalyticNumberTheory/DirichletSeries/Convergence.lean",
+    "origin": "barycenter/antsrc/AnalyticNumberTheory/DirichletSeries/Convergence.lean",
+    "sha256": "d2e5daf9e655f04a3a96957008e0a220cb257491310524748656db7e61f3fa4a",
+    "deps": []
+  },
+  "AnalyticNumberTheory.DirichletSeries.Perron": {
+    "file": "AnalyticNumberTheory/DirichletSeries/Perron.lean",
+    "origin": "barycenter/antsrc/AnalyticNumberTheory/DirichletSeries/Perron.lean",
+    "sha256": "695544475b29b41665ca2a0260e00c2565b94b24db888099d492ffcf9afab558",
+    "deps": [
+      "AnalyticNumberTheory.DirichletSeries.Convergence"
+    ]
+  },
+  "AnalyticNumberTheory.DirichletSeries.PerronRectangle": {
+    "file": "AnalyticNumberTheory/DirichletSeries/PerronRectangle.lean",
+    "origin": "barycenter/antsrc/AnalyticNumberTheory/DirichletSeries/PerronRectangle.lean",
+    "sha256": "1fd161982494e5952e59fc53890e72d23c0bca76d1adda7ca166956252298d4b",
+    "deps": [
+      "AnalyticNumberTheory.DirichletSeries.Perron"
+    ]
+  },
+  "AnalyticNumberTheory.PrimeDistribution.ArithmeticProgressions": {
+    "file": "AnalyticNumberTheory/PrimeDistribution/ArithmeticProgressions.lean",
+    "origin": "barycenter/antsrc/AnalyticNumberTheory/PrimeDistribution/ArithmeticProgressions.lean",
+    "sha256": "1b825b9ec4442c5f3a088e9977e65aaf67562936df3af39a1d2d75c2d6ff22ba",
+    "deps": [
+      "AnalyticNumberTheory.DirichletSeries.PerronRectangle",
+      "AnalyticNumberTheory.AnalyticTools.Summation.Abel",
+      "AnalyticNumberTheory.DirichletSeries.Perron"
+    ]
+  },
+  "AnalyticNumberTheory.AdditiveNumberTheory.Goldbach": {
+    "file": "AnalyticNumberTheory/AdditiveNumberTheory/Goldbach.lean",
+    "origin": "barycenter/antsrc/AnalyticNumberTheory/AdditiveNumberTheory/Goldbach.lean",
+    "sha256": "623fe5ea3e0d229ac13f28029b5f16114f2ceb327c139b9f0aaeeb2ab777a626",
+    "deps": [
+      "AnalyticNumberTheory.AnalyticTools.QuadraticEulerFactors",
+      "AnalyticNumberTheory.AdditiveNumberTheory.CircleMethod",
+      "AnalyticNumberTheory.AnalyticTools.Gamma.InfiniteProducts",
+      "AnalyticNumberTheory.DirichletLFunctions.GaussSums",
+      "AnalyticNumberTheory.ExponentialSums.VaughanIdentity",
+      "AnalyticNumberTheory.PrimeDistribution.ArithmeticProgressions",
+      "AnalyticNumberTheory.PrimeDistribution.Chebyshev"
+    ]
+  },
+  "AnalyticNumberTheory.AdditiveNumberTheory.GoldbachMajorArcs": {
+    "file": "AnalyticNumberTheory/AdditiveNumberTheory/GoldbachMajorArcs.lean",
+    "origin": "barycenter/antsrc/AnalyticNumberTheory/AdditiveNumberTheory/GoldbachMajorArcs.lean",
+    "sha256": "e489e5efe0ee522efdf32f9dfd5924bdd0315bdcb4323feaea378b8e1c86224c",
+    "deps": [
+      "AnalyticNumberTheory.AdditiveNumberTheory.Goldbach",
+      "AnalyticNumberTheory.AnalyticTools.Summation.Abel"
+    ]
+  },
+  "AnalyticNumberTheory.AdditiveNumberTheory.GoldbachMajorArcIntegral": {
+    "file": "AnalyticNumberTheory/AdditiveNumberTheory/GoldbachMajorArcIntegral.lean",
+    "origin": "barycenter/antsrc/AnalyticNumberTheory/AdditiveNumberTheory/GoldbachMajorArcIntegral.lean",
+    "sha256": "a6dec9938ab361c8dad19e8f75b55b785e06c80e1204c135b0ab354d685e7b38",
+    "deps": [
+      "AnalyticNumberTheory.AdditiveNumberTheory.GoldbachMajorArcs"
+    ]
+  },
+  "AnalyticNumberTheory.ExponentialSums.LinearAndWeyl": {
+    "file": "AnalyticNumberTheory/ExponentialSums/LinearAndWeyl.lean",
+    "origin": "barycenter/antsrc/AnalyticNumberTheory/ExponentialSums/LinearAndWeyl.lean",
+    "sha256": "570a7ba0ba06842cca7d9855b4ea3f407cf277e2c9ee0529c7cba0e316c7bb78",
+    "deps": []
+  },
+  "AnalyticNumberTheory.AdditiveNumberTheory.GoldbachSingularIntegral": {
+    "file": "AnalyticNumberTheory/AdditiveNumberTheory/GoldbachSingularIntegral.lean",
+    "origin": "barycenter/antsrc/AnalyticNumberTheory/AdditiveNumberTheory/GoldbachSingularIntegral.lean",
+    "sha256": "77c37a6fbad3528de9abe1009849b60254553434881134eb013f60de4b481ccd",
+    "deps": [
+      "AnalyticNumberTheory.AdditiveNumberTheory.GoldbachMajorArcIntegral",
+      "AnalyticNumberTheory.ExponentialSums.LinearAndWeyl"
+    ]
+  },
+  "AnalyticNumberTheory.AdditiveNumberTheory.GoldbachMajorArcReduction": {
+    "file": "AnalyticNumberTheory/AdditiveNumberTheory/GoldbachMajorArcReduction.lean",
+    "origin": "barycenter/antsrc/AnalyticNumberTheory/AdditiveNumberTheory/GoldbachMajorArcReduction.lean",
+    "sha256": "ac0fb554dfa3172039eccd82c952b507ac74611f1903d573b961e1e7074caacc",
+    "deps": [
+      "AnalyticNumberTheory.AdditiveNumberTheory.GoldbachSingularIntegral"
+    ]
+  },
+  "AnalyticNumberTheory.AdditiveNumberTheory.GoldbachAsymptotic": {
+    "file": "AnalyticNumberTheory/AdditiveNumberTheory/GoldbachAsymptotic.lean",
+    "origin": "barycenter/antsrc/AnalyticNumberTheory/AdditiveNumberTheory/GoldbachAsymptotic.lean",
+    "sha256": "ee356128be9241f09543ccf122ab812c2ba0a20c661739505b38bf80e4cd7ce1",
+    "deps": [
+      "AnalyticNumberTheory.AdditiveNumberTheory.GoldbachMajorArcReduction"
+    ]
+  },
+  "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.BorelCaratheodory": {
+    "file": "AnalyticNumberTheory/AnalyticTools/ComplexAnalysis/BorelCaratheodory.lean",
+    "origin": "barycenter/antsrc/AnalyticNumberTheory/AnalyticTools/ComplexAnalysis/BorelCaratheodory.lean",
+    "sha256": "39d24fefb052e5b18dcced2737c04cd874d46893c3b9c994320e9f9b2f6abb24",
+    "deps": []
+  },
+  "AnalyticNumberTheory.DirichletSeries.Operations": {
+    "file": "AnalyticNumberTheory/DirichletSeries/Operations.lean",
+    "origin": "barycenter/antsrc/AnalyticNumberTheory/DirichletSeries/Operations.lean",
+    "sha256": "dc7022556f5a431d81862197986fdadbf090e4b4055052f6f3c826759f5f1108",
+    "deps": []
+  },
+  "AnalyticNumberTheory.AnalyticTools.Transforms": {
+    "file": "AnalyticNumberTheory/AnalyticTools/Transforms.lean",
+    "origin": "barycenter/antsrc/AnalyticNumberTheory/AnalyticTools/Transforms.lean",
+    "sha256": "955a80159bc40d221249df85c7dcb0db6da893bfb149fbac6eab385ab8b1b6c2",
+    "deps": []
+  },
+  "AnalyticNumberTheory.AnalyticTools.Gamma.Basic": {
+    "file": "AnalyticNumberTheory/AnalyticTools/Gamma/Basic.lean",
+    "origin": "barycenter/antsrc/AnalyticNumberTheory/AnalyticTools/Gamma/Basic.lean",
+    "sha256": "0dace3db3c862fe093ba25c1affb837b39b26bc7db3b8f6a565afba5e8629dc5",
+    "deps": []
+  },
+  "AnalyticNumberTheory.AnalyticTools.Gamma.Stirling": {
+    "file": "AnalyticNumberTheory/AnalyticTools/Gamma/Stirling.lean",
+    "origin": "barycenter/antsrc/AnalyticNumberTheory/AnalyticTools/Gamma/Stirling.lean",
+    "sha256": "86e548433be3ac37becc4227a07509d2f39d42d0e71451348613855020f294c1",
+    "deps": [
+      "AnalyticNumberTheory.AnalyticTools.Summation.EulerMaclaurin",
+      "AnalyticNumberTheory.AnalyticTools.Gamma.Basic"
+    ]
+  },
+  "AnalyticNumberTheory.AnalyticTools.EntireFunctions.Order": {
+    "file": "AnalyticNumberTheory/AnalyticTools/EntireFunctions/Order.lean",
+    "origin": "barycenter/antsrc/AnalyticNumberTheory/AnalyticTools/EntireFunctions/Order.lean",
+    "sha256": "e7ff7bcd3eeb11b4a229089e0ee8b3c8ac9b8538892f16cbb1c801fc141e7286",
+    "deps": []
+  },
+  "AnalyticNumberTheory.RiemannZeta.FunctionalEquation": {
+    "file": "AnalyticNumberTheory/RiemannZeta/FunctionalEquation.lean",
+    "origin": "barycenter/antsrc/AnalyticNumberTheory/RiemannZeta/FunctionalEquation.lean",
+    "sha256": "66f19dbcca5042c4bf6b30da4aaf23d4c160ceeaa8fd5a1336e02c64e893983f",
+    "deps": [
+      "AnalyticNumberTheory.AnalyticTools.Transforms",
+      "AnalyticNumberTheory.AnalyticTools.Summation.EulerMaclaurin",
+      "AnalyticNumberTheory.AnalyticTools.Gamma.Basic",
+      "AnalyticNumberTheory.AnalyticTools.Gamma.Stirling",
+      "AnalyticNumberTheory.AnalyticTools.EntireFunctions.Order"
+    ]
+  },
+  "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.PhragmenLindelof": {
+    "file": "AnalyticNumberTheory/AnalyticTools/ComplexAnalysis/PhragmenLindelof.lean",
+    "origin": "barycenter/antsrc/AnalyticNumberTheory/AnalyticTools/ComplexAnalysis/PhragmenLindelof.lean",
+    "sha256": "d4dc3d37fe9e48a5444e1b8957aa73048bd9be455b8747508458e707a753499f",
+    "deps": []
+  },
+  "AnalyticNumberTheory.DirichletSeries.VerticalOrder": {
+    "file": "AnalyticNumberTheory/DirichletSeries/VerticalOrder.lean",
+    "origin": "barycenter/antsrc/AnalyticNumberTheory/DirichletSeries/VerticalOrder.lean",
+    "sha256": "e740deb9940769bdc94a63446a49b295486ac44d2c19d8915f54fe6a1f0d7c9f",
+    "deps": [
+      "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.PhragmenLindelof",
+      "AnalyticNumberTheory.DirichletSeries.Convergence"
+    ]
+  },
+  "AnalyticNumberTheory.RiemannZeta.PoleAndBounds": {
+    "file": "AnalyticNumberTheory/RiemannZeta/PoleAndBounds.lean",
+    "origin": "barycenter/antsrc/AnalyticNumberTheory/RiemannZeta/PoleAndBounds.lean",
+    "sha256": "b934ef86691169d73adfaddf6c5c59aa787a7d59c4141d72c130de9f1ca03837",
+    "deps": [
+      "AnalyticNumberTheory.AnalyticTools.Transforms",
+      "AnalyticNumberTheory.AnalyticTools.Summation.EulerMaclaurin",
+      "AnalyticNumberTheory.AnalyticTools.Gamma.Basic",
+      "AnalyticNumberTheory.AnalyticTools.Gamma.Stirling",
+      "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.PhragmenLindelof",
+      "AnalyticNumberTheory.DirichletSeries.VerticalOrder"
+    ]
+  },
+  "AnalyticNumberTheory.DirichletSeries.HalfIntegerPerron": {
+    "file": "AnalyticNumberTheory/DirichletSeries/HalfIntegerPerron.lean",
+    "origin": "barycenter/antsrc/AnalyticNumberTheory/DirichletSeries/HalfIntegerPerron.lean",
+    "sha256": "d081c7703f033d9408c7504ee287d23359450082fdbba3b5b18705624b7dc513",
+    "deps": [
+      "AnalyticNumberTheory.AnalyticTools.Summation.Abel",
+      "AnalyticNumberTheory.DirichletSeries.Perron"
+    ]
+  },
+  "AnalyticNumberTheory.PrimeDistribution.TwistedPerron": {
+    "file": "AnalyticNumberTheory/PrimeDistribution/TwistedPerron.lean",
+    "origin": "barycenter/antsrc/AnalyticNumberTheory/PrimeDistribution/TwistedPerron.lean",
+    "sha256": "27ae73ce9a49ca7f606cb41e22455c32ba22a8812ccaff8e0ae7096d25c0eaa7",
+    "deps": [
+      "AnalyticNumberTheory.DirichletSeries.HalfIntegerPerron",
+      "AnalyticNumberTheory.PrimeDistribution.ArithmeticProgressions"
+    ]
+  },
+  "AnalyticNumberTheory.PrimeDistribution.PrimeNumberTheorem": {
+    "file": "AnalyticNumberTheory/PrimeDistribution/PrimeNumberTheorem.lean",
+    "origin": "barycenter/antsrc/AnalyticNumberTheory/PrimeDistribution/PrimeNumberTheorem.lean",
+    "sha256": "224decb903e45080ae46ef21845123329a9faeee21428d9f794c4431bf2bdb37",
+    "deps": [
+      "AnalyticNumberTheory.AnalyticTools.Summation.Abel",
+      "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.BorelCaratheodory",
+      "AnalyticNumberTheory.DirichletSeries.Operations",
+      "AnalyticNumberTheory.DirichletSeries.Perron",
+      "AnalyticNumberTheory.RiemannZeta.FunctionalEquation",
+      "AnalyticNumberTheory.RiemannZeta.PoleAndBounds",
+      "AnalyticNumberTheory.PrimeDistribution.Chebyshev",
+      "AnalyticNumberTheory.PrimeDistribution.TwistedPerron"
+    ]
+  },
+  "AnalyticNumberTheory.DirichletSeries.EulerProduct": {
+    "file": "AnalyticNumberTheory/DirichletSeries/EulerProduct.lean",
+    "origin": "barycenter/antsrc/AnalyticNumberTheory/DirichletSeries/EulerProduct.lean",
+    "sha256": "3577746d4be1ce9fdb88808c7a28853b06f231e7a27e3eaf08e7d355e5195dac",
+    "deps": []
+  },
+  "AnalyticNumberTheory.DirichletLFunctions.Characters": {
+    "file": "AnalyticNumberTheory/DirichletLFunctions/Characters.lean",
+    "origin": "barycenter/antsrc/AnalyticNumberTheory/DirichletLFunctions/Characters.lean",
+    "sha256": "a566f1f0cb2e1abeccbc2289dcf3d8421e6c2334bc675fef4741bcc4251e6f82",
+    "deps": []
+  },
+  "AnalyticNumberTheory.DirichletLFunctions.CharacterSums": {
+    "file": "AnalyticNumberTheory/DirichletLFunctions/CharacterSums.lean",
+    "origin": "barycenter/antsrc/AnalyticNumberTheory/DirichletLFunctions/CharacterSums.lean",
+    "sha256": "587517279944204d7360f330069e48c56e3dbf98352a0a3fb99a8e207f06f33b",
+    "deps": [
+      "AnalyticNumberTheory.AnalyticTools.Summation.Abel",
+      "AnalyticNumberTheory.DirichletSeries.Convergence"
+    ]
+  },
+  "AnalyticNumberTheory.DirichletLFunctions.FunctionalEquation": {
+    "file": "AnalyticNumberTheory/DirichletLFunctions/FunctionalEquation.lean",
+    "origin": "barycenter/antsrc/AnalyticNumberTheory/DirichletLFunctions/FunctionalEquation.lean",
+    "sha256": "371d2195846402f3a59da29454084ec2582949054e089eafa6d4979267fd89b0",
+    "deps": [
+      "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.PhragmenLindelof",
+      "AnalyticNumberTheory.AnalyticTools.Gamma.Stirling",
+      "AnalyticNumberTheory.AnalyticTools.Summation.Abel",
+      "AnalyticNumberTheory.AnalyticTools.Summation.EulerMaclaurin"
+    ]
+  },
+  "AnalyticNumberTheory.DirichletLFunctions.ZeroFreeRegion": {
+    "file": "AnalyticNumberTheory/DirichletLFunctions/ZeroFreeRegion.lean",
+    "origin": "barycenter/antsrc/AnalyticNumberTheory/DirichletLFunctions/ZeroFreeRegion.lean",
+    "sha256": "3d513e4a83e5068d01577a2669c739eb68cae37c59d3859488b75aae0085a2fe",
+    "deps": [
+      "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.BorelCaratheodory",
+      "AnalyticNumberTheory.DirichletSeries.EulerProduct",
+      "AnalyticNumberTheory.DirichletSeries.Operations",
+      "AnalyticNumberTheory.RiemannZeta.FunctionalEquation",
+      "AnalyticNumberTheory.RiemannZeta.PoleAndBounds",
+      "AnalyticNumberTheory.DirichletLFunctions.Characters",
+      "AnalyticNumberTheory.DirichletLFunctions.CharacterSums",
+      "AnalyticNumberTheory.DirichletLFunctions.FunctionalEquation"
+    ]
+  },
+  "AnalyticNumberTheory.PrimeDistribution.CharacterLogDerivRectangle": {
+    "file": "AnalyticNumberTheory/PrimeDistribution/CharacterLogDerivRectangle.lean",
+    "origin": "barycenter/antsrc/AnalyticNumberTheory/PrimeDistribution/CharacterLogDerivRectangle.lean",
+    "sha256": "0581751839eb1e38ead211322de22cb36f5b5cf8ab89f306b3cb1707d564c2db",
+    "deps": [
+      "AnalyticNumberTheory.DirichletLFunctions.ZeroFreeRegion"
+    ]
+  },
+  "AnalyticNumberTheory.PrimeDistribution.SiegelWalfiszRegion": {
+    "file": "AnalyticNumberTheory/PrimeDistribution/SiegelWalfiszRegion.lean",
+    "origin": "barycenter/antsrc/AnalyticNumberTheory/PrimeDistribution/SiegelWalfiszRegion.lean",
+    "sha256": "7667621168196ff129938e94e53ce9acda221ad10f0678685955f441522743b1",
+    "deps": [
+      "AnalyticNumberTheory.PrimeDistribution.CharacterLogDerivRectangle"
+    ]
+  },
+  "AnalyticNumberTheory.PrimeDistribution.SiegelWalfisz": {
+    "file": "AnalyticNumberTheory/PrimeDistribution/SiegelWalfisz.lean",
+    "origin": "barycenter/antsrc/AnalyticNumberTheory/PrimeDistribution/SiegelWalfisz.lean",
+    "sha256": "3240c085e386b4073d90d22baa7e979f7c2b1e8914defe466706ab02d1116c9c",
+    "deps": [
+      "AnalyticNumberTheory.PrimeDistribution.PrimeNumberTheorem",
+      "AnalyticNumberTheory.PrimeDistribution.SiegelWalfiszRegion"
+    ]
+  },
+  "AnalyticNumberTheory.AdditiveNumberTheory.GoldbachBinarySeries": {
+    "file": "AnalyticNumberTheory/AdditiveNumberTheory/GoldbachBinarySeries.lean",
+    "origin": "barycenter/antsrc/AnalyticNumberTheory/AdditiveNumberTheory/GoldbachBinarySeries.lean",
+    "sha256": "779c96f547415fd0414a69ce0472372acdea90efe4d28cd5bc9eae9f459806dd",
+    "deps": [
+      "AnalyticNumberTheory.AdditiveNumberTheory.Goldbach",
+      "AnalyticNumberTheory.ExponentialSums.LinearAndWeyl"
+    ]
+  },
+  "AnalyticNumberTheory.AdditiveNumberTheory.GoldbachBinaryMajorArcs": {
+    "file": "AnalyticNumberTheory/AdditiveNumberTheory/GoldbachBinaryMajorArcs.lean",
+    "origin": "barycenter/antsrc/AnalyticNumberTheory/AdditiveNumberTheory/GoldbachBinaryMajorArcs.lean",
+    "sha256": "099b2fa6574ddadcbe9e23db58e20f0a8448e44ee156cccbc8458e72e987b420",
+    "deps": [
+      "AnalyticNumberTheory.AdditiveNumberTheory.GoldbachSingularIntegral",
+      "AnalyticNumberTheory.AdditiveNumberTheory.GoldbachBinarySeries"
+    ]
+  },
+  "AnalyticNumberTheory.AdditiveNumberTheory.GoldbachBinaryMinorArcs": {
+    "file": "AnalyticNumberTheory/AdditiveNumberTheory/GoldbachBinaryMinorArcs.lean",
+    "origin": "barycenter/antsrc/AnalyticNumberTheory/AdditiveNumberTheory/GoldbachBinaryMinorArcs.lean",
+    "sha256": "4b0490352dbede488ef35d831628fed42cc3749cfe4ae9949b6bae1f6194958c",
+    "deps": [
+      "AnalyticNumberTheory.AdditiveNumberTheory.Goldbach"
+    ]
+  },
+  "Window": {
+    "file": "Window.lean",
+    "origin": "barycenter/Window.lean",
+    "sha256": "49c5a67e6ae502c80aaad6dfc9b2f374e28604f00496e41db8cf3f372d81872c",
+    "deps": [
+      "AnalyticNumberTheory.AdditiveNumberTheory.GoldbachAsymptotic",
+      "AnalyticNumberTheory.PrimeDistribution.SiegelWalfisz",
+      "AnalyticNumberTheory.AdditiveNumberTheory.GoldbachBinaryMajorArcs",
+      "AnalyticNumberTheory.AdditiveNumberTheory.GoldbachBinaryMinorArcs"
+    ]
+  },
+  "TwoPrimes": {
+    "file": "TwoPrimes.lean",
+    "origin": "barycenter/TwoPrimes.lean",
+    "sha256": "1b0a0a2a1b0d38d6a73c0fceca125a8083483476a901e40ae4ebc7b9a40f8681",
+    "deps": [
+      "Window"
+    ]
+  },
+  "RoughFourier": {
+    "file": "RoughFourier.lean",
+    "origin": "barycenter/RoughFourier.lean",
+    "sha256": "38b4ad902b6b17ad1314103da99bb2889256801a152a66a7ee628c7cb62571fc",
+    "deps": [
+      "AnalyticNumberTheory.AdditiveNumberTheory.GoldbachAsymptotic",
+      "AnalyticNumberTheory.PrimeDistribution.SiegelWalfisz"
+    ]
+  },
+  "ThreePrimes": {
+    "file": "ThreePrimes.lean",
+    "origin": "barycenter/ThreePrimes.lean",
+    "sha256": "40f52603b00e75a34a00100ca6e5465a48da47c0a787c38066d5b19b22707bf1",
+    "deps": [
+      "TwoPrimes",
+      "RoughFourier"
+    ]
+  },
+  "FourthCube": {
+    "file": "FourthCube.lean",
+    "origin": "barycenter/FourthCube.lean",
+    "sha256": "75e92c706fc1e380b4bf01e22fc1bd68cb1a7f7d513692ba65fde367c93ab88e",
+    "deps": [
+      "ThreePrimes"
+    ]
+  },
+  "FourthPath": {
+    "file": "FourthPath.lean",
+    "origin": "barycenter/FourthPath.lean",
+    "sha256": "5bcd12337b0c330d8d9b9d65014c7ece9130ba06cc322fd950ae28adb4483902",
+    "deps": [
+      "FourthCube"
+    ]
+  },
+  "FourthSieve": {
+    "file": "FourthSieve.lean",
+    "origin": "barycenter/FourthSieve.lean",
+    "sha256": "d6b0656cb6fbf4443e4078b60132a04c2db0a0f88e15eb6ab17455aa9b6688b4",
+    "deps": [
+      "FourthCube"
+    ]
+  },
+  "FourthCross": {
+    "file": "FourthCross.lean",
+    "origin": "barycenter/FourthCross.lean",
+    "sha256": "0d2a033b50ff7058ccf5eafe0d4916627a14815a1b8f2a20259555edb911a057",
+    "deps": [
+      "FourthPath",
+      "FourthSieve"
+    ]
+  },
+  "FourthLocal": {
+    "file": "FourthLocal.lean",
+    "origin": "barycenter/FourthLocal.lean",
+    "sha256": "736d75a09019f022e320512a040802f9118b04247cad83f340a91f1c45aa7a9f",
+    "deps": [
+      "FourthSieve"
+    ]
+  },
+  "FourthBounded": {
+    "file": "FourthBounded.lean",
+    "origin": "barycenter/FourthBounded.lean",
+    "sha256": "8fff518cf9cc356161cffdea25a675286a3b095bd83452c25e6434a268a23097",
+    "deps": [
+      "FourthLocal"
+    ]
+  },
+  "Fourth23": {
+    "file": "Fourth23.lean",
+    "origin": "barycenter/Fourth23.lean",
+    "sha256": "5d3041ee90f021e24f0983100cb2fca7f98be0d2ce18c3593ca113258b4c0a7a",
+    "deps": [
+      "FourthBounded"
+    ]
+  },
+  "FourthFaces": {
+    "file": "FourthFaces.lean",
+    "origin": "barycenter/FourthFaces.lean",
+    "sha256": "b3911eb6dff01143b0ea9dc7ccb0187cea49e299745dacc169ac073a3f00f257",
+    "deps": [
+      "FourthSieve"
+    ]
+  },
+  "Fourth8": {
+    "file": "Fourth8.lean",
+    "origin": "barycenter/Fourth8.lean",
+    "sha256": "42b943c6578c22cee68da8a519caa0cbd49566bfb6b2d1ca573e971e09b42a38",
+    "deps": [
+      "Fourth23",
+      "FourthFaces"
+    ]
+  },
+  "Fourth7": {
+    "file": "Fourth7.lean",
+    "origin": "barycenter/Fourth7.lean",
+    "sha256": "34b0d97a19c052de9d3a663fdd4fcb5c258d0f9689dd95ec6d729b24dd9834ad",
+    "deps": [
+      "Fourth8"
+    ]
+  },
+  "Fourth6": {
+    "file": "Fourth6.lean",
+    "origin": "barycenter/Fourth6.lean",
+    "sha256": "af481b0c81efa84f8ce376b34fa8ba177b6a48e5463016be1d01dca1ef25e397",
+    "deps": [
+      "Fourth7"
+    ]
+  },
+  "Fourth5": {
+    "file": "Fourth5.lean",
+    "origin": "barycenter/Fourth5.lean",
+    "sha256": "31953b8d8f5057d9d9ecbadfc8cda9a9746f1ecd5601997c041a0800b99e7f33",
+    "deps": [
+      "Fourth6"
+    ]
+  },
+  "ThirdTransfer": {
+    "file": "ThirdTransfer.lean",
+    "origin": "barycenter/ThirdTransfer.lean",
+    "sha256": "cbf7094d35574b64d669d3f30652c32a1762b1e2c395d6095e74bea6b92e268b",
+    "deps": [
+      "Fourth5"
+    ]
+  },
+  "FourthThree": {
+    "file": "FourthThree.lean",
+    "origin": "barycenter-grid/FourthThree.lean",
+    "sha256": "01c0771b28a8a8eeda11ded8c1a8eccb3938b581a0c949099639d6d0d47e7774",
+    "deps": [
+      "FourthCross",
+      "ThirdTransfer"
+    ]
+  },
+  "ChenSieve": {
+    "file": "ChenSieve.lean",
+    "origin": "barycenter/ChenSieve.lean",
+    "sha256": "84ec66fd5a511bf00fe3480e86aee378638b256bf86d5dc73022adc78eb69a2b",
+    "deps": [
+      "Fourth23"
+    ]
+  },
+  "ChenSwitch": {
+    "file": "ChenSwitch.lean",
+    "origin": "barycenter/ChenSwitch.lean",
+    "sha256": "870d8b93ed41c282e4632f95006babdb0b76d62ec57c725889982e095239341f",
+    "deps": [
+      "ChenSieve"
+    ]
+  },
+  "ChenFourier": {
+    "file": "ChenFourier.lean",
+    "origin": "barycenter/ChenFourier.lean",
+    "sha256": "74d3b7f95f7733e37481a1cc21af4495cbd1f11cf536ab9932bae9bf8933010d",
+    "deps": [
+      "ChenSwitch"
+    ]
+  },
+  "ChenLocal": {
+    "file": "ChenLocal.lean",
+    "origin": "barycenter/ChenLocal.lean",
+    "sha256": "267e1a8109c4ce08aff54d4b059c6113f2c6c9c34ea0016fa041c72da9cdc24c",
+    "deps": [
+      "ChenFourier"
+    ]
+  },
+  "ChenBoard2": {
+    "file": "ChenBoard2.lean",
+    "origin": "barycenter/ChenBoard2.lean",
+    "sha256": "a402ff019d3594e4040fc1ebf249b0d6290b5019963f3f58fc426470a25e9aed",
+    "deps": [
+      "ChenLocal",
+      "ThirdTransfer"
+    ]
+  },
+  "ChenSelect": {
+    "file": "ChenSelect.lean",
+    "origin": "barycenter/ChenSelect.lean",
+    "sha256": "70534e0a750dbba52ce0ea9d2489b97c6b58effad65c92dd12efa17819d1ed65",
+    "deps": [
+      "ChenBoard2"
+    ]
+  },
+  "P2Statement": {
+    "file": "P2Statement.lean",
+    "origin": "barycenter-p2/P2Statement.lean",
+    "sha256": "01e56145feda52da5d2fe10019b128eac82eef3e8749578bda894bc7015ebe83",
+    "deps": [
+      "FourthThree",
+      "ChenSelect"
+    ]
+  },
+  "ChenNumeric": {
+    "file": "ChenNumeric.lean",
+    "origin": "barycenter/ChenNumeric.lean",
+    "sha256": "66f789dae44a054abed8e0d50a19f16ed33fa8b74d1c2ff8aff9deec16815f52",
+    "deps": [
+      "ChenSelect"
+    ]
+  },
+  "ChenSignal": {
+    "file": "ChenSignal.lean",
+    "origin": "barycenter/ChenSignal.lean",
+    "sha256": "9ae8c7ce71b6dc9f0d369efd12ad88f8c4a00507f4046005b1f6e11838addc7e",
+    "deps": [
+      "ChenNumeric"
+    ]
+  },
+  "RichTwo": {
+    "file": "RichTwo.lean",
+    "origin": "barycenter-manytwo/RichTwo.lean",
+    "sha256": "976eff6da7b3fff9eaed6ddbb2d39787696e98a3eb88d94d02634a00563d6635",
+    "deps": [
+      "ChenSelect"
+    ]
+  },
+  "P2Result": {
+    "file": "P2Result.lean",
+    "origin": "barycenter-p2/P2Result.lean",
+    "sha256": "3ed480eee77b645805b2f410c9588c671d5eb49beced24d93d2e044b1ed5b6b8",
+    "deps": [
+      "P2Statement",
+      "ChenSignal",
+      "RichTwo"
+    ]
+  },
+  "FourthTwo": {
+    "file": "FourthTwo.lean",
+    "origin": "barycenter/FourthTwo.lean",
+    "sha256": "e5924ca26c52566081addf5c33d53416bb551b56274d393a1f19c73808d88cba",
+    "deps": [
+      "ChenSignal",
+      "FourthThree"
+    ]
+  },
+  "AbundantTwo": {
+    "file": "AbundantTwo.lean",
+    "origin": "barycenter-manytwo/AbundantTwo.lean",
+    "sha256": "5c8adcc4067920c5b8c1bf2c42fee6f9b931f032caf434f122d19833574ba69c",
+    "deps": [
+      "FourthTwo"
+    ]
+  },
+  "P2Certified": {
+    "file": "P2Certified.lean",
+    "origin": "barycenter-p2/P2Certified.lean",
+    "sha256": "4de0203ff79f477cfe2071c669a925718a58010283cdace954cdd0150f5e32fb",
+    "deps": [
+      "P2Result",
+      "AbundantTwo"
+    ]
+  },
+  "P2Explicit": {
+    "file": "P2Explicit.lean",
+    "origin": "barycenter/P2Explicit.lean",
+    "sha256": "c495b2f7da9904e0dd3a46d1eeab36a13bc619f5d8a44de41d098c807c55d9e7",
+    "deps": [
+      "FourthTwo"
+    ]
+  },
+  "P2Rows": {
+    "file": "P2Rows.lean",
+    "origin": "barycenter-p2rows/P2Rows.lean",
+    "sha256": "c17d59087f90913756691bcb57d6e0638b43e7a8f072b2ac4860f3e389cabf10",
+    "deps": [
+      "AbundantTwo"
+    ]
+  },
+  "AvoidTwo": {
+    "file": "AvoidTwo.lean",
+    "origin": "barycenter-p2avoid/AvoidTwo.lean",
+    "sha256": "7ef9d52bd8adfe29cba98bec0e2ec1d26907237a5eec63ebfa5ea7705d9507e9",
+    "deps": [
+      "RichTwo"
+    ]
+  },
+  "P2Square": {
+    "file": "P2Square.lean",
+    "origin": "barycenter-p2/P2Square.lean",
+    "sha256": "eba4d8c66e2feaff733d4ccafa0abd0f9881c7eae5019dff13bc1ea9faf91c0b",
+    "deps": [
+      "AbundantTwo",
+      "AvoidTwo"
+    ]
+  },
+  "AvoidBudget": {
+    "file": "AvoidBudget.lean",
+    "origin": "barycenter-p2avoid/AvoidBudget.lean",
+    "sha256": "23e869432812751b106a2213b2e0f489f0c954d164233fb9ffe25e575607b096",
+    "deps": [
+      "AvoidTwo"
+    ]
+  },
+  "AvoidAbundant": {
+    "file": "AvoidAbundant.lean",
+    "origin": "barycenter-p2avoid/AvoidAbundant.lean",
+    "sha256": "438f492c0eadc2d1015733eeb91c586e674803eb8177fd7d83aad2930a54b30d",
+    "deps": [
+      "AvoidBudget",
+      "AbundantTwo"
+    ]
+  },
+  "P2Collision": {
+    "file": "P2Collision.lean",
+    "origin": "barycenter-p2/P2Collision.lean",
+    "sha256": "bb41790f72d47c09f095df26c4d892b2e7f99992a58b93ea97dae0425804b9df",
+    "deps": [
+      "P2Square",
+      "AvoidAbundant"
+    ]
+  },
+  "P2Separate": {
+    "file": "P2Separate.lean",
+    "origin": "barycenter-p2/P2Separate.lean",
+    "sha256": "cb6f44248c65f90cb2f535f0f998f7a2074d180a71438614a478f4ed99356f1d",
+    "deps": [
+      "P2Collision"
+    ]
+  },
+  "P2Robust": {
+    "file": "P2Robust.lean",
+    "origin": "barycenter-p2/P2Robust.lean",
+    "sha256": "019cdfb79f6bbbabfc3c91b175423853cda212830702acbc26e75a7b9d7a7f56",
+    "deps": [
+      "P2Separate"
+    ]
+  },
+  "GreedyTwo": {
+    "file": "GreedyTwo.lean",
+    "origin": "barycenter-p2avoid/GreedyTwo.lean",
+    "sha256": "434002ccc595616d2c13480e42ee1fb22259e0b10b8a198aade8e2f87bb33343",
+    "deps": []
+  },
+  "P2Eighth": {
+    "file": "P2Eighth.lean",
+    "origin": "barycenter/P2Eighth.lean",
+    "sha256": "12e4f30e0573d77f0476ce1f13391918df183d8e8b33258fed426d6d43e2147e",
+    "deps": [
+      "FourthTwo"
+    ]
+  },
+  "ClaimDescent": {
+    "file": "ClaimDescent.lean",
+    "origin": "barycenter-p2/ClaimDescent.lean",
+    "sha256": "56251b79d60bfca8d07e3a88d95e8a83574d48074b385e91c7dc6c06974b9406",
+    "deps": [
+      "TwoPrimes"
+    ]
+  },
+  "ExactOrder": {
+    "file": "ExactOrder.lean",
+    "origin": "barycenter-manytwo/ExactOrder.lean",
+    "sha256": "1b40fbed25cf74753608994cd967137f3e1f2f6f4c4d4c0a98bcdfdda5cc2fcf",
+    "deps": [
+      "P2Rows"
+    ]
+  },
+  "JointOverlap": {
+    "file": "JointOverlap.lean",
+    "origin": "barycenter-p2/JointOverlap.lean",
+    "sha256": "2193d179f3c8efa9e03e5da041228430ea57ad8b0090552216d19d67998d5dec",
+    "deps": [
+      "TwoPrimes",
+      "AnalyticNumberTheory.PrimeDistribution.Chebyshev"
+    ]
+  },
+  "ParityCore": {
+    "file": "ParityCore.lean",
+    "origin": "barycenter-parity/ParityCore.lean",
+    "sha256": "544b9d1eecf26e83b60af6455e7921a897c2b39e2d49af3ff67db61fb30627d2",
+    "deps": [
+      "AbundantTwo"
+    ]
+  },
+  "BiasCells": {
+    "file": "BiasCells.lean",
+    "origin": "barycenter-p2/BiasCells.lean",
+    "sha256": "2fe0fa10ce72d240a53cb9e3e107f0d3ce25f33d75113f63d7a2bf7efdbe452b",
+    "deps": [
+      "JointOverlap",
+      "ParityCore"
+    ]
+  },
+  "BiasDensity": {
+    "file": "BiasDensity.lean",
+    "origin": "barycenter-p2/BiasDensity.lean",
+    "sha256": "7889160793744a63f3352a1f88ed110065d93be4f0792c83edcfb754002ef2fe",
+    "deps": [
+      "BiasCells"
+    ]
+  },
+  "BiasGap": {
+    "file": "BiasGap.lean",
+    "origin": "barycenter-p2/BiasGap.lean",
+    "sha256": "ba125d91dcd040f925fe8db6e7240ce15153e455ec5c143c64ebad1943de0534",
+    "deps": [
+      "BiasDensity",
+      "ExactOrder"
+    ]
+  },
+  "BiasTotal": {
+    "file": "BiasTotal.lean",
+    "origin": "barycenter-p2/BiasTotal.lean",
+    "sha256": "b59c59bbd28fc06dc546c2605f3d1d50cfc64cbbd4df1069cad534bcf91653b2",
+    "deps": [
+      "BiasGap"
+    ]
+  },
+  "ParityCount": {
+    "file": "ParityCount.lean",
+    "origin": "barycenter-parity/ParityCount.lean",
+    "sha256": "a806ee6babc20d6c7cc7773728fd054f99b2be7d4b06ce80b6e2aa7fe9a90f57",
+    "deps": [
+      "ParityCore"
+    ]
+  },
+  "ParityPoint": {
+    "file": "ParityPoint.lean",
+    "origin": "barycenter-parity/ParityPoint.lean",
+    "sha256": "4983ba5289de3f71c4a1ed1305972632308ac02449dd694184224527eb6c2483",
+    "deps": [
+      "ParityCore"
+    ]
+  },
+  "ParityMirror": {
+    "file": "ParityMirror.lean",
+    "origin": "barycenter-parity/ParityMirror.lean",
+    "sha256": "aa7f7ca53f1838f90e19aaba37d2c57a86752368ab218e82fb309a5e71748025",
+    "deps": [
+      "ParityPoint"
+    ]
+  },
+  "ParityAxis": {
+    "file": "ParityAxis.lean",
+    "origin": "barycenter-parity/ParityAxis.lean",
+    "sha256": "8e86b395ff0a390f6dd9630d89962625ec05be759df9976c71b95359d068bf18",
+    "deps": [
+      "ParityPoint"
+    ]
+  },
+  "ParityResidue": {
+    "file": "ParityResidue.lean",
+    "origin": "barycenter-parity/ParityResidue.lean",
+    "sha256": "ea6c3d86093dc5ac94a49c8ff9aad81acb3e8a8cd06aa9cb4585521432d98bbe",
+    "deps": [
+      "ParityCore"
+    ]
+  },
+  "ParityExample": {
+    "file": "ParityExample.lean",
+    "origin": "barycenter-parity/ParityExample.lean",
+    "sha256": "fc2f171c103781b8445d02a34e6a34f71ff231980daaaf7211f92a2c3562ca10",
+    "deps": [
+      "ParityResidue"
+    ]
+  },
+  "ParityClasses": {
+    "file": "ParityClasses.lean",
+    "origin": "barycenter-parity/ParityClasses.lean",
+    "sha256": "7045b7726a80628f2196d43e2bab7c19c57d54d8bcf819bfe9dd0f9e4a04c0a1",
+    "deps": [
+      "ParityCore"
+    ]
+  },
+  "ParityEnergy": {
+    "file": "ParityEnergy.lean",
+    "origin": "barycenter-parity/ParityEnergy.lean",
+    "sha256": "9a44e97a570695197f1cead6b8e40dac8cfb0eab76d5b2336173ad037aa50d76",
+    "deps": [
+      "ParityClasses",
+      "ParityPoint"
+    ]
+  },
+  "ParityHarmonic": {
+    "file": "ParityHarmonic.lean",
+    "origin": "barycenter-parity/ParityHarmonic.lean",
+    "sha256": "f86be89083b1c0016e786cd7a3c7501a39d189dcf944b263917f48fd8ed65543",
+    "deps": [
+      "ParityEnergy",
+      "AnalyticNumberTheory.PrimeDistribution.Chebyshev"
+    ]
+  },
+  "ParityThreshold": {
+    "file": "ParityThreshold.lean",
+    "origin": "barycenter-parity/ParityThreshold.lean",
+    "sha256": "fdce7458db0ce3f460170962b37b4ff811d845973d0e11fa1fcd5908f8d2f25a",
+    "deps": [
+      "ParityHarmonic"
+    ]
+  },
+  "RectPrime": {
+    "file": "RectPrime.lean",
+    "origin": "barycenter/RectPrime.lean",
+    "sha256": "f245d022a3e37332e4406f2423f1b5b96cf9df9061de0180a32c9b149384d69f",
+    "deps": [
+      "ParityCore"
+    ]
+  },
+  "P2Packing": {
+    "file": "P2Packing.lean",
+    "origin": "barycenter-p2/P2Packing.lean",
+    "sha256": "18a9c61de34ea63a070eb3a8460378dd88b54bbb8557224425d7b014e0bc677d",
+    "deps": [
+      "P2Robust",
+      "GreedyTwo"
+    ]
+  },
+  "P2Paths": {
+    "file": "P2Paths.lean",
+    "origin": "barycenter-p2/P2Paths.lean",
+    "sha256": "f4ec8e2ee3f2fa4dbb63b012a3c32e665718aba743b95848f7d399ccf05678be",
+    "deps": [
+      "P2Rows",
+      "P2Result"
+    ]
+  },
+  "Shadow": {
+    "file": "Shadow.lean",
+    "origin": "barycenter-p2rows/Shadow.lean",
+    "sha256": "193a5fa98200bd390f9335b13838c7da4f2150830c8e8c2edf05b620857e4e2c",
+    "deps": [
+      "P2Rows"
+    ]
+  },
+  "ParityCapacity": {
+    "file": "ParityCapacity.lean",
+    "origin": "barycenter-parity/ParityCapacity.lean",
+    "sha256": "813e711ec0e70364049c1ee95f4be38eea0bf23b47c67a29f7fe685b2b9e1c6a",
+    "deps": [
+      "ParityEnergy"
+    ]
+  },
+  "RankPrime": {
+    "file": "RankPrime.lean",
+    "origin": "barycenter/RankPrime.lean",
+    "sha256": "c576650c8c532d73f0ebe1be0a29f445be8c6828439384215e2113872b09c44b",
+    "deps": [
+      "RectPrime"
+    ]
+  },
+  "BiasRows": {
+    "file": "BiasRows.lean",
+    "origin": "barycenter-p2/BiasRows.lean",
+    "sha256": "6275d99d53ae8fb0748e96a06163263d976ce22249c5efdb5bbc87da74777aef",
+    "deps": [
+      "BiasGap"
+    ]
+  },
+  "BiasPartners": {
+    "file": "BiasPartners.lean",
+    "origin": "barycenter-p2/BiasPartners.lean",
+    "sha256": "59297efea5e8b06ae944decded20ee7556b00d9ad2aebc3eda70884813962521",
+    "deps": [
+      "BiasRows"
+    ]
+  },
+  "Pad": {
+    "file": "Pad.lean",
+    "origin": "barycenter-p2rows/Pad.lean",
+    "sha256": "411f8c3dd41c85b96ab80dbda98bf71517926c3978967efc32092e8f61393728",
+    "deps": [
+      "Shadow"
+    ]
+  },
+  "ParityAbel": {
+    "file": "ParityAbel.lean",
+    "origin": "barycenter-parity/ParityAbel.lean",
+    "sha256": "6c5e415b3ec8576abbcb42bfa1dc53d1f9392c546593e6b82cf29686f8113409",
+    "deps": [
+      "ParityHarmonic"
+    ]
+  },
+  "ParityWeight": {
+    "file": "ParityWeight.lean",
+    "origin": "barycenter-parity/ParityWeight.lean",
+    "sha256": "984303b4fff9d6b740db3c7eee82cff57ebc66c60dfbd0a2200e701d234a3d3a",
+    "deps": [
+      "ParityAbel",
+      "ParityCapacity"
+    ]
+  },
+  "ParityBalance": {
+    "file": "ParityBalance.lean",
+    "origin": "barycenter-parity/ParityBalance.lean",
+    "sha256": "9b71add9bfe55b2dc0beed8e39fc5efa371621c676ec683f77a605bc49cc95ea",
+    "deps": [
+      "ParityWeight",
+      "ParityThreshold"
+    ]
+  },
+  "BiasContinue": {
+    "file": "BiasContinue.lean",
+    "origin": "barycenter-p2/BiasContinue.lean",
+    "sha256": "0dafba9e39812daf772edd016deae9ec73b9dca5e4461a7b1d31708fe596d0a8",
+    "deps": [
+      "BiasPartners",
+      "Pad"
+    ]
+  },
+  "BiasFence": {
+    "file": "BiasFence.lean",
+    "origin": "barycenter-p2/BiasFence.lean",
+    "sha256": "f1106d28ef4c0ca121d00dfb36948fbfefd88c7ca4b96ca3ea6e6b13381d6946",
+    "deps": [
+      "BiasContinue"
+    ]
+  },
+  "BiasLaunch": {
+    "file": "BiasLaunch.lean",
+    "origin": "barycenter-p2/BiasLaunch.lean",
+    "sha256": "73956dfb8e68972a31291c9e2e7739bd875bccd901acc6bc7ec4df4bd6dcee6a",
+    "deps": [
+      "BiasFence"
+    ]
+  },
+  "PrimeRows": {
+    "file": "PrimeRows.lean",
+    "origin": "barycenter/PrimeRows.lean",
+    "sha256": "4860e213c30389a196ea826448c87dbba2c8ef89eacf59954c9ee50fd282535d",
+    "deps": [
+      "RectPrime"
+    ]
+  },
+  "PrimeParents": {
+    "file": "PrimeParents.lean",
+    "origin": "barycenter/PrimeParents.lean",
+    "sha256": "2f27b1070d1519ef5eef682571d4d203e4c7720ad537be47af0c77d6da3c47b1",
+    "deps": [
+      "PrimeRows"
+    ]
+  },
+  "PrimeRetain": {
+    "file": "PrimeRetain.lean",
+    "origin": "barycenter-p2/PrimeRetain.lean",
+    "sha256": "9921c613c2ffa46046f4b2c09ea1918bb6fe640880c4d0bfa6c22204d3feb538",
+    "deps": [
+      "PrimeRows",
+      "Pad"
+    ]
+  },
+  "PrimeZone": {
+    "file": "PrimeZone.lean",
+    "origin": "barycenter-p2/PrimeZone.lean",
+    "sha256": "f685a99e4154392a7ff8f1cb06494d2ebbaf6d2fa135ca2125903255f2edb386",
+    "deps": [
+      "PrimeRetain"
+    ]
+  },
+  "PrimeRoutes": {
+    "file": "PrimeRoutes.lean",
+    "origin": "barycenter-p2/PrimeRoutes.lean",
+    "sha256": "34617440f8c5c3b44e24e400d882d3acacb0474c5eade84dad80eca4a0e3df43",
+    "deps": [
+      "PrimeZone"
+    ]
+  },
+  "Crowding": {
+    "file": "Crowding.lean",
+    "origin": "barycenter-p2rows/Crowding.lean",
+    "sha256": "9d614a826dadaceea80c27869d1a7760cc41b70631671677e761ef1c3815eadc",
+    "deps": [
+      "P2Rows"
+    ]
+  },
+  "Quantitative": {
+    "file": "Quantitative.lean",
+    "origin": "barycenter-p2/Quantitative.lean",
+    "sha256": "d733967a98ec297c06112f356df754eefebdf1df201c9520294d14fbfe9b2c75",
+    "deps": [
+      "Window"
+    ]
+  },
+  "PrimeStep": {
+    "file": "PrimeStep.lean",
+    "origin": "barycenter-p2/PrimeStep.lean",
+    "sha256": "f254435ab59c128d8dc28d1bc0afaea6e8fcffdf80af05238f6924e60da6e7a2",
+    "deps": [
+      "PrimeRoutes"
+    ]
+  },
+  "PrimeSwitch": {
+    "file": "PrimeSwitch.lean",
+    "origin": "barycenter-p2/PrimeSwitch.lean",
+    "sha256": "324d50c28b3f6063f3ff7ee2a0efd5a1100924f9b91cf2ab0e11b0fefe720eac",
+    "deps": [
+      "PrimeStep"
+    ]
+  },
+  "Alignment": {
+    "file": "Alignment.lean",
+    "origin": "barycenter-p2rows/Alignment.lean",
+    "sha256": "c686cfebca3b906fccc9f15042d9edb8f0ef1e06f5593480f4f0cb40235cc5f1",
+    "deps": [
+      "Pad"
+    ]
+  },
+  "RowSpectrum": {
+    "file": "RowSpectrum.lean",
+    "origin": "barycenter/RowSpectrum.lean",
+    "sha256": "151ac3e80de7b586b94aef4859a06d28cb5c5960948215af30832bc237640fdf",
+    "deps": [
+      "ThreePrimes"
+    ]
+  },
+  "ShiftedCorrelation": {
+    "file": "ShiftedCorrelation.lean",
+    "origin": "barycenter-p2/ShiftedCorrelation.lean",
+    "sha256": "9fac6684f6a02bab27b74470b5318249aa1cf611544eee55364d7d4264b7d698",
+    "deps": [
+      "Quantitative"
+    ]
+  },
+  "PureCorrelation": {
+    "file": "PureCorrelation.lean",
+    "origin": "barycenter-p2/PureCorrelation.lean",
+    "sha256": "cc820eb66fba1af7f440a13cdb6f13b94ae9eb234923a8d993ee8f1cce1b4827",
+    "deps": [
+      "ShiftedCorrelation",
+      "RoughFourier"
+    ]
+  },
+  "MinorCorrelation": {
+    "file": "MinorCorrelation.lean",
+    "origin": "barycenter-p2/MinorCorrelation.lean",
+    "sha256": "461f2dc1b38ae8b49e76049293978d1937888d00a4b51cfca93f760ece2c076c",
+    "deps": [
+      "PureCorrelation"
+    ]
+  },
+  "PrimeAlignment": {
+    "file": "PrimeAlignment.lean",
+    "origin": "barycenter-p2/PrimeAlignment.lean",
+    "sha256": "605bd18ff6c32db297f90ae0b4a687d816b9b4bf47ff5922768f7d6b2ca5ad2f",
+    "deps": [
+      "PrimeSwitch",
+      "Alignment"
+    ]
+  },
+  "PrimeIntervals": {
+    "file": "PrimeIntervals.lean",
+    "origin": "barycenter/PrimeIntervals.lean",
+    "sha256": "e6d73b5aaa145f919dfe54e73d6a8af5d9613bc82fd18e4103d2524f5a139357",
+    "deps": [
+      "RowSpectrum",
+      "PrimeParents"
+    ]
+  },
+  "ExactFlowBase": {
+    "file": "ExactFlowBase.lean",
+    "origin": "barycenter-p2/ExactFlowBase.lean",
+    "sha256": "d73ef7005688311787e4e94ef865425a12185e30064c2267d66e72272067c8db",
+    "deps": [
+      "Quantitative",
+      "Pad"
+    ]
+  },
+  "ExactFlowBands": {
+    "file": "ExactFlowBands.lean",
+    "origin": "barycenter-p2/ExactFlowBands.lean",
+    "sha256": "de185159ddcac1a61c201fdcdb80e6cab00a69477cf160750c1233dc37320f3f",
+    "deps": [
+      "ExactFlowBase"
+    ]
+  },
+  "RowBox": {
+    "file": "RowBox.lean",
+    "origin": "barycenter-parity/RowBox.lean",
+    "sha256": "a2c921fd487e4cb8bb8082ffc43fb616e2b35bf489506312f6895b9267afefc9",
+    "deps": []
+  },
+  "RowTest": {
+    "file": "RowTest.lean",
+    "origin": "barycenter-parity/RowTest.lean",
+    "sha256": "5491900caf7b10e4aa5d1d0ad3b6f0a1236a99314bb72729260422af9553122d",
+    "deps": [
+      "RowBox"
+    ]
+  },
+  "RowForms": {
+    "file": "RowForms.lean",
+    "origin": "barycenter-parity/RowForms.lean",
+    "sha256": "60cfe6e2f402a466eecddbf9a434c05fe4d6417f795e18b5e9f24d54898e88a8",
+    "deps": [
+      "RowBox"
+    ]
+  },
+  "RowLocal": {
+    "file": "RowLocal.lean",
+    "origin": "barycenter-parity/RowLocal.lean",
+    "sha256": "9c75aa78c5cd9c9604b30b36f2e626cb9b68c57f77dc98b84fb68353d7d5beed",
+    "deps": [
+      "RowTest",
+      "RowForms"
+    ]
+  },
+  "RowSampler": {
+    "file": "RowSampler.lean",
+    "origin": "barycenter-parity/RowSampler.lean",
+    "sha256": "1a3b77e62f0b18e9fa729f245da6b0cbaa20801fd36452fc6de3d81b1898ad2a",
+    "deps": [
+      "RowLocal"
+    ]
+  },
+  "RowCost": {
+    "file": "RowCost.lean",
+    "origin": "barycenter-parity/RowCost.lean",
+    "sha256": "3d525dab0e858411a4cd302840a749ef3880f64c1e46633f31d6e8b2e259768f",
+    "deps": [
+      "RowTest"
+    ]
+  },
+  "RowClip": {
+    "file": "RowClip.lean",
+    "origin": "barycenter-parity/RowClip.lean",
+    "sha256": "176334459bd9d5b4719ebb19e31842b40ac4a0735bd4df0ae9e61598e93ef9e4",
+    "deps": [
+      "RowCost"
+    ]
+  },
+  "RowLog": {
+    "file": "RowLog.lean",
+    "origin": "barycenter-parity/RowLog.lean",
+    "sha256": "e2d1b5bbe284d694db5102038cfaf61d4e94e9c133131f102562f48d978331ea",
+    "deps": [
+      "AnalyticNumberTheory.PrimeDistribution.Chebyshev",
+      "RowClip"
+    ]
+  },
+  "RowCount": {
+    "file": "RowCount.lean",
+    "origin": "barycenter-parity/RowCount.lean",
+    "sha256": "fb91e35e52ca61363096484f55d5919448754c7a4b6a7590fea96566513eb03a",
+    "deps": [
+      "RowSampler",
+      "RowLog",
+      "TwoPrimes"
+    ]
+  },
+  "RowRaw": {
+    "file": "RowRaw.lean",
+    "origin": "barycenter-parity/RowRaw.lean",
+    "sha256": "d1a8d60b73b343a28d0ddd2be202d7f6077abcc1b6e99460a1c56cb4d6d3ffcc",
+    "deps": [
+      "RowCount"
+    ]
+  },
+  "RowPrime": {
+    "file": "RowPrime.lean",
+    "origin": "barycenter-parity/RowPrime.lean",
+    "sha256": "0535e32a83919ed3016d4e3cc4c9cf4b3c35b6b02115782e3eca94aaee239269",
+    "deps": [
+      "RowCount"
+    ]
+  },
+  "RowDensity": {
+    "file": "RowDensity.lean",
+    "origin": "barycenter-parity/RowDensity.lean",
+    "sha256": "fd3edf55f0b474e1697e21cb43b7baf1ee507d18ff72bdd622b2743ae444e1dc",
+    "deps": [
+      "RowRaw",
+      "RowPrime"
+    ]
+  },
+  "RowBound": {
+    "file": "RowBound.lean",
+    "origin": "barycenter-parity/RowBound.lean",
+    "sha256": "0786f7a78ccfda027767ace928280f4b3eff013faff5c8b91b77949e75194ffc",
+    "deps": [
+      "RowLog"
+    ]
+  },
+  "RowPairs": {
+    "file": "RowPairs.lean",
+    "origin": "barycenter-parity/RowPairs.lean",
+    "sha256": "276b61afca6408af72efa8264f2b9cef2ca7f2a9e51128ed19ace6b273999b0c",
+    "deps": [
+      "RowCount",
+      "RowBound"
+    ]
+  },
+  "RowFibers": {
+    "file": "RowFibers.lean",
+    "origin": "barycenter-parity/RowFibers.lean",
+    "sha256": "b31cdcf4ae82863fd690e6c91220cd65d270bad32eab6d5a6b79b837cd855067",
+    "deps": [
+      "RowPairs"
+    ]
+  },
+  "RowJoint": {
+    "file": "RowJoint.lean",
+    "origin": "barycenter-parity/RowJoint.lean",
+    "sha256": "b722989ec3af50893a5589914a4947bff834f3936e98aaa42abf461b2ec01f81",
+    "deps": [
+      "RowFibers"
+    ]
+  },
+  "RowCauchy": {
+    "file": "RowCauchy.lean",
+    "origin": "barycenter-parity/RowCauchy.lean",
+    "sha256": "c505f126896541aa6db85ff525eb30c6779fb44f5059ea00d7359f89d5ea9f96",
+    "deps": [
+      "RowJoint"
+    ]
+  },
+  "RowRich": {
+    "file": "RowRich.lean",
+    "origin": "barycenter-parity/RowRich.lean",
+    "sha256": "cd2cf744319fd8dd625b8ec2437a5941b20257696f051fb16a9c512e09a6add9",
+    "deps": [
+      "RowDensity",
+      "RowCauchy"
+    ]
+  },
+  "RowDistinct": {
+    "file": "RowDistinct.lean",
+    "origin": "barycenter-parity/RowDistinct.lean",
+    "sha256": "6aad781e20490146e7408639d471a28909e96500957e92a4972f1412f980bd92",
+    "deps": [
+      "RowPairs"
+    ]
+  },
+  "RowMany": {
+    "file": "RowMany.lean",
+    "origin": "barycenter-parity/RowMany.lean",
+    "sha256": "4c04df5513580db11af7168b2d7830c81236d58f327cfb7fe37af42db746cfb0",
+    "deps": [
+      "RowRich",
+      "RowDistinct"
+    ]
+  },
+  "RowPort": {
+    "file": "RowPort.lean",
+    "origin": "barycenter-parity/RowPort.lean",
+    "sha256": "7083d0e7ee970fced139df3b84defd7ce31696cedd6987f592cf19e17efc150b",
+    "deps": [
+      "RowDistinct",
+      "ParityPoint"
+    ]
+  },
+  "RowTarget": {
+    "file": "RowTarget.lean",
+    "origin": "barycenter-parity/RowTarget.lean",
+    "sha256": "d899a5d5db899c87f4d92ec0e2d6b4bcfaec89785581792987a64d0c5201f947",
+    "deps": [
+      "RowMany",
+      "RowPort"
+    ]
+  },
+  "RowWindow": {
+    "file": "RowWindow.lean",
+    "origin": "barycenter-parity/RowWindow.lean",
+    "sha256": "371a0509b222906170cdf0c6e0f4fcf4814364005fa0de0db04b72805015d25c",
+    "deps": [
+      "RowDensity"
+    ]
+  },
+  "RowExceptions": {
+    "file": "RowExceptions.lean",
+    "origin": "barycenter-parity/RowExceptions.lean",
+    "sha256": "ed405ba1fd7676a877d20124bab360a70f1d34edb223b28c9d9691dd07114bb9",
+    "deps": [
+      "RowWindow"
+    ]
+  },
+  "RowResult": {
+    "file": "RowResult.lean",
+    "origin": "barycenter-parity/RowResult.lean",
+    "sha256": "66e0d74a994bec310ca530bbd430b3928f9074640fb7e41acf06c28e2e0002a2",
+    "deps": [
+      "RowTarget",
+      "RowExceptions"
+    ]
+  },
+  "RowEight": {
+    "file": "RowEight.lean",
+    "origin": "barycenter-parity/RowEight.lean",
+    "sha256": "8f130e5f129a37268377af15e104fac15ebaec70259607e7865036ddee22c634",
+    "deps": [
+      "RowResult"
+    ]
+  },
+  "ExactFlowStep": {
+    "file": "ExactFlowStep.lean",
+    "origin": "barycenter-p2/ExactFlowStep.lean",
+    "sha256": "32890a70552ed4b2ef246c94ff693e4ae526fb6d58117f832816f47830e70f97",
+    "deps": [
+      "ExactFlowBands"
+    ]
+  },
+  "ExactFlowPath": {
+    "file": "ExactFlowPath.lean",
+    "origin": "barycenter-p2/ExactFlowPath.lean",
+    "sha256": "4f3d3dd4e5c844fbc6686bdfd62ff91e00f2ef0b08ab3918080b555ae70c1063",
+    "deps": [
+      "ExactFlowStep",
+      "Alignment"
+    ]
+  },
+  "ExactFlowRoots": {
+    "file": "ExactFlowRoots.lean",
+    "origin": "barycenter-p2/ExactFlowRoots.lean",
+    "sha256": "e5721bc89dc6cda24eaace52448e973106ff97c3eee3e07f03c1675c006ee206",
+    "deps": [
+      "ExactFlowPath"
+    ]
+  },
+  "Advantage": {
+    "file": "Advantage.lean",
+    "origin": "barycenter-p2rows/Advantage.lean",
+    "sha256": "027353d6ebb43a01f0793b42476f0c9fd4f2f9938177083f7acd53c2edc7bddb",
+    "deps": [
+      "Pad"
+    ]
+  },
+  "PrimeNeighbors": {
+    "file": "PrimeNeighbors.lean",
+    "origin": "barycenter/PrimeNeighbors.lean",
+    "sha256": "cf2096c05c27583f265a9ed24fe235105812bb73ffab59b636268649c73735cd",
+    "deps": [
+      "PrimeIntervals"
+    ]
+  },
+  "PrimeWindows": {
+    "file": "PrimeWindows.lean",
+    "origin": "barycenter/PrimeWindows.lean",
+    "sha256": "7470c59586c4cec12fbae79490cbe10bbea698633a9a5ed4e2f2080b4eecdb78",
+    "deps": [
+      "PrimeNeighbors"
+    ]
+  },
+  "IntervalLaunch": {
+    "file": "IntervalLaunch.lean",
+    "origin": "barycenter-p2rows/IntervalLaunch.lean",
+    "sha256": "2b7a66b8c81ff8732adba06d33604106786ccb7c077a500241cc97348ccede94",
+    "deps": [
+      "PrimeAlignment",
+      "PrimeIntervals"
+    ]
+  },
+  "CubeStability": {
+    "file": "CubeStability.lean",
+    "origin": "barycenter-p2/CubeStability.lean",
+    "sha256": "7020ca760d939fed1caaad7aa56b064063e63c3e0aac2b711256561bd9bb794b",
+    "deps": [
+      "ShiftedCorrelation"
+    ]
+  },
+  "ZeroPoint": {
+    "file": "ZeroPoint.lean",
+    "origin": "barycenter-p2/ZeroPoint.lean",
+    "sha256": "31aa586003174f38255c923ec0b1dc48c3f0f201a682799eae5f00b27b3bd3b0",
+    "deps": [
+      "PureCorrelation"
+    ]
+  },
+  "WindowSupport": {
+    "file": "WindowSupport.lean",
+    "origin": "barycenter-p2/WindowSupport.lean",
+    "sha256": "0edcc8b388611ef5ca16f774191a7717dd26430d9abdaf74a04e8d2fdc70ab65",
+    "deps": [
+      "CubeStability"
+    ]
+  },
+  "PrimeCorrelation": {
+    "file": "PrimeCorrelation.lean",
+    "origin": "barycenter-p2/PrimeCorrelation.lean",
+    "sha256": "8e1d86103ade6e58e9029a031e67ca312163f0870d9cc08bc56629ab6988e4e8",
+    "deps": [
+      "MinorCorrelation"
+    ]
+  },
+  "PlainCorrelation": {
+    "file": "PlainCorrelation.lean",
+    "origin": "barycenter-p2/PlainCorrelation.lean",
+    "sha256": "cfb617209c8b92cea7ecdb27530bcb29256749f259bc3add19f360dab4c89d0e",
+    "deps": [
+      "PrimeCorrelation"
+    ]
+  },
+  "NinePool": {
+    "file": "NinePool.lean",
+    "origin": "barycenter-parity/NinePool.lean",
+    "sha256": "616dd522533ba03d38898b38696eff315ab5f88aff1b051c2073ebd38b730d70",
+    "deps": [
+      "PrimeParents"
+    ]
+  },
+  "NineRows": {
+    "file": "NineRows.lean",
+    "origin": "barycenter-parity/NineRows.lean",
+    "sha256": "af5820f32394aa085435a9078ffc50e40bfb837476e2a831c301f98736169fd5",
+    "deps": [
+      "NinePool"
+    ]
+  },
+  "NineTest": {
+    "file": "NineTest.lean",
+    "origin": "barycenter-parity/NineTest.lean",
+    "sha256": "ccded7c6526fb2791c419ef5c6b8305173dbb4bc881535751fd945294a319dff",
+    "deps": [
+      "RowBox"
+    ]
+  },
+  "NineCut": {
+    "file": "NineCut.lean",
+    "origin": "barycenter-parity/NineCut.lean",
+    "sha256": "4685320e3be18ca1a10d310aa3972d71f7ebf999f12c74697fb0c8192d37d430",
+    "deps": [
+      "RowSampler"
+    ]
+  },
+  "NineSampler": {
+    "file": "NineSampler.lean",
+    "origin": "barycenter-parity/NineSampler.lean",
+    "sha256": "192da14bc55d77cf15123ea756979b2b674ea0fa1cf3e065cd6f3c633e55c63d",
+    "deps": [
+      "NineTest",
+      "NineCut"
+    ]
+  },
+  "NineCost": {
+    "file": "NineCost.lean",
+    "origin": "barycenter-parity/NineCost.lean",
+    "sha256": "45636c6c00e3c838e09bc0ca0a5550ede1063e80efe463fb1c106b10e7dd4425",
+    "deps": [
+      "NineTest"
+    ]
+  },
+  "NineClip": {
+    "file": "NineClip.lean",
+    "origin": "barycenter-parity/NineClip.lean",
+    "sha256": "2de7fc14641f1ec6825cbef409ce4e6956572ed77e8fc58531183c1b91362ed6",
+    "deps": [
+      "NineCost"
+    ]
+  },
+  "NineLog": {
+    "file": "NineLog.lean",
+    "origin": "barycenter-parity/NineLog.lean",
+    "sha256": "462d7c0d4a75408a956d1f4d21e9740fbdd3b320f6ab0ed8e829fa5a25e6f168",
+    "deps": [
+      "RowLog",
+      "AnalyticNumberTheory.PrimeDistribution.Chebyshev",
+      "NineClip"
+    ]
+  },
+  "NineBound": {
+    "file": "NineBound.lean",
+    "origin": "barycenter-parity/NineBound.lean",
+    "sha256": "0707c25db257e53d60c032de84d7c861aea3b502f29270b0e512aa0e8cff5014",
+    "deps": [
+      "NineLog"
+    ]
+  },
+  "NineCount": {
+    "file": "NineCount.lean",
+    "origin": "barycenter-parity/NineCount.lean",
+    "sha256": "ecea7d60054a0b9aecb1c1a878fa8a03e20a23844090b5683f7db7415eb6d3c0",
+    "deps": [
+      "NineSampler",
+      "NineBound",
+      "RowPairs"
+    ]
+  },
+  "NinePower": {
+    "file": "NinePower.lean",
+    "origin": "barycenter-parity/NinePower.lean",
+    "sha256": "01396fffc2b75f54d85724c8f1bcd6b7f9699ab4e844deb06477b21f246f2479",
+    "deps": [
+      "NineCount",
+      "PrimeParents"
+    ]
+  },
+  "NineLane": {
+    "file": "NineLane.lean",
+    "origin": "barycenter-parity/NineLane.lean",
+    "sha256": "4f8891cbd145d3c18050a394adcf893751c9c7b65bd19ecbd09dda7bd392a365",
+    "deps": [
+      "NinePool",
+      "NineCount"
+    ]
+  },
+  "NineSupply": {
+    "file": "NineSupply.lean",
+    "origin": "barycenter-parity/NineSupply.lean",
+    "sha256": "67ed1d5dcce390c101813e3a89a16a98ca11b3495a8bbde718d62a47524f945d",
+    "deps": [
+      "NineRows",
+      "NinePower",
+      "NineLane"
+    ]
+  },
+  "NineValues": {
+    "file": "NineValues.lean",
+    "origin": "barycenter-parity/NineValues.lean",
+    "sha256": "1509941407fee32877f313bfc833177fbc5706406b0ed75bf2446e0ced78fdeb",
+    "deps": [
+      "NineSupply",
+      "RowPort"
+    ]
+  },
+  "NineResult": {
+    "file": "NineResult.lean",
+    "origin": "barycenter-parity/NineResult.lean",
+    "sha256": "038de8dc1115d1f120efdacd0bb5e8d0703603080761ef84b0a88d3f7e19fd75",
+    "deps": [
+      "NineValues"
+    ]
+  },
+  "GridCorrelation": {
+    "file": "GridCorrelation.lean",
+    "origin": "barycenter-p2/GridCorrelation.lean",
+    "sha256": "36ef1a29ddb11504a2bdf92a5551222a75ac362e767c00ecc12166d2b9a11707",
+    "deps": [
+      "PlainCorrelation"
+    ]
+  },
+  "PolyWindows": {
+    "file": "PolyWindows.lean",
+    "origin": "barycenter-p2/PolyWindows.lean",
+    "sha256": "a76d309455ba69a3bf89fbe043f5bde05281631618e5caefa228909fcec4bd82",
+    "deps": [
+      "Quantitative"
+    ]
+  },
+  "ZeroDecay": {
+    "file": "ZeroDecay.lean",
+    "origin": "barycenter-p2/ZeroDecay.lean",
+    "sha256": "78999617d433fb49cf6afc2cd6d34ffdf1d54a9c19d686f33773dab06093817d",
+    "deps": [
+      "ZeroPoint"
+    ]
+  },
+  "CubeBudget": {
+    "file": "CubeBudget.lean",
+    "origin": "barycenter-p2/CubeBudget.lean",
+    "sha256": "e6c3baf684f7a15be497b3be86f2c760a6d48eb5ca9e90414f98d482421b1f9c",
+    "deps": [
+      "WindowSupport",
+      "ZeroDecay"
+    ]
+  },
+  "CorrectedWindows": {
+    "file": "CorrectedWindows.lean",
+    "origin": "barycenter-p2/CorrectedWindows.lean",
+    "sha256": "2c335ebb30902c1bba529aa02f8383b6e8d9eb4bd0925f38e9b1fe094cb5ef53",
+    "deps": [
+      "CubeBudget"
+    ]
+  },
+  "PrimeShared": {
+    "file": "PrimeShared.lean",
+    "origin": "barycenter/PrimeShared.lean",
+    "sha256": "ff0bfb01773bfbb5c6f98ca58cd6472d8442142cebb44e3b8ee9d1bacb3d886a",
+    "deps": [
+      "PrimeWindows"
+    ]
+  },
+  "IntervalOffsets": {
+    "file": "IntervalOffsets.lean",
+    "origin": "barycenter-p2rows/IntervalOffsets.lean",
+    "sha256": "90d2403c16ace58adf662fc94c1c74149ba58f7311d44bc826c21462626ee59f",
+    "deps": [
+      "IntervalLaunch"
+    ]
+  },
+  "PartnerCore": {
+    "file": "PartnerCore.lean",
+    "origin": "barycenter-p2rows/PartnerCore.lean",
+    "sha256": "a7f61048f7c58606217a0225fc9d38ebf9a0a3f10aee301a9e02dc4d3f86540e",
+    "deps": [
+      "IntervalOffsets"
+    ]
+  },
+  "BoostDensity": {
+    "file": "BoostDensity.lean",
+    "origin": "barycenter-parity/BoostDensity.lean",
+    "sha256": "7676f594e4dd87ee4268681dd6d7b4e0c1bb6e8ffe99021dcc4ef6732c75394b",
+    "deps": [
+      "PrimeParents",
+      "RowLog"
+    ]
+  },
+  "BoostLocal": {
+    "file": "BoostLocal.lean",
+    "origin": "barycenter-parity/BoostLocal.lean",
+    "sha256": "a3ac2ef29778217a2c926f2baf6a2c8c128f183ed07e9edd1a41292d5105d181",
+    "deps": [
+      "BoostDensity"
+    ]
+  },
+  "BoostTail": {
+    "file": "BoostTail.lean",
+    "origin": "barycenter-parity/BoostTail.lean",
+    "sha256": "fadcd6934bc4e7d1275e39f6e4bc26e4a0f9a04b191a8af30f664ab33f8e0d35",
+    "deps": [
+      "BoostDensity"
+    ]
+  },
+  "BoostLevels": {
+    "file": "BoostLevels.lean",
+    "origin": "barycenter-parity/BoostLevels.lean",
+    "sha256": "aef8346b6e43191cbc34b2f5bf3e21bf46751a89ba5315ebe1c66205d57c69b9",
+    "deps": [
+      "PrimeParents"
+    ]
+  },
+  "BoostRect": {
+    "file": "BoostRect.lean",
+    "origin": "barycenter-parity/BoostRect.lean",
+    "sha256": "bd572b2504bf5e4199dcf341a053be9560c7f3f009ddf71d9ded7c6b9ee6907f",
+    "deps": [
+      "BoostLocal",
+      "BoostTail",
+      "BoostLevels"
+    ]
+  },
+  "BoostRows": {
+    "file": "BoostRows.lean",
+    "origin": "barycenter-parity/BoostRows.lean",
+    "sha256": "d7c5176fe163991885462bdb28f462f7b7d8a71e3f6d74c932276bc32b303748",
+    "deps": [
+      "BoostRect",
+      "NineResult"
+    ]
+  },
+  "BoostPower": {
+    "file": "BoostPower.lean",
+    "origin": "barycenter-parity/BoostPower.lean",
+    "sha256": "a27ccbce4aab53053e69a234a400412a992e7916908d4d3ba20a18ec5a173f57",
+    "deps": [
+      "BoostRect",
+      "NineResult"
+    ]
+  },
+  "BoostSupply": {
+    "file": "BoostSupply.lean",
+    "origin": "barycenter-parity/BoostSupply.lean",
+    "sha256": "99d4ba43a20b8edb175da3532afa45268c172cf132e8ac93b82eacc19bc4f046",
+    "deps": [
+      "BoostRows",
+      "BoostPower"
+    ]
+  },
+  "BoostWitness": {
+    "file": "BoostWitness.lean",
+    "origin": "barycenter-parity/BoostWitness.lean",
+    "sha256": "2bc0f0534bbeb7398792d97b0ff2bd3e26c5f5a44df92a6e3ce6cd11c9d75cf2",
+    "deps": [
+      "BoostSupply"
+    ]
+  },
+  "BoostResult": {
+    "file": "BoostResult.lean",
+    "origin": "barycenter-parity/BoostResult.lean",
+    "sha256": "05c70a08fae0ef56e4f6175a4ba8ed824d4a8d231dc177bab15806c480b82bd5",
+    "deps": [
+      "BoostWitness"
+    ]
+  },
+  "FourForms": {
+    "file": "FourForms.lean",
+    "origin": "barycenter-p2/FourForms.lean",
+    "sha256": "b0bbf996528b9585c8f77c08988dcd6bcd4e6f449e44f9f7613ff41e23d655f5",
+    "deps": [
+      "JointOverlap"
+    ]
+  },
+  "FourTest": {
+    "file": "FourTest.lean",
+    "origin": "barycenter-p2/FourTest.lean",
+    "sha256": "a29a259410524986ca1e2b491455dfac582c541881c76c6b7f1527e99c532604",
+    "deps": [
+      "JointOverlap",
+      "AnalyticNumberTheory.PrimeDistribution.Chebyshev"
+    ]
+  },
+  "FourValues": {
+    "file": "FourValues.lean",
+    "origin": "barycenter-overlap/FourValues.lean",
+    "sha256": "7abb502b4231b75890e1529a6bb24caa160cf13c772d7787cae7a412a6f31efa",
+    "deps": [
+      "FourForms",
+      "FourTest"
+    ]
+  },
+  "FourCells": {
+    "file": "FourCells.lean",
+    "origin": "barycenter-p2/FourCells.lean",
+    "sha256": "f1bab8d68bad94091aec291aafb0a7bd674482ebfc470db6e14f5eb2a1c88f25",
+    "deps": [
+      "FourValues",
+      "JointOverlap"
+    ]
+  },
+  "FourRows": {
+    "file": "FourRows.lean",
+    "origin": "barycenter-overlap/FourRows.lean",
+    "sha256": "74c7f59672c3cc646d831eab977cf43a39363c06d271681a3112aab43688df06",
+    "deps": [
+      "FourCells"
+    ]
+  },
+  "FullRows": {
+    "file": "FullRows.lean",
+    "origin": "barycenter-p2/FullRows.lean",
+    "sha256": "b60d818e94b25e32118527bb9422c75a4a84a9a042c1effa816ee6d55f7cf25b",
+    "deps": [
+      "FourRows",
+      "JointOverlap"
+    ]
+  },
+  "DualMoment": {
+    "file": "DualMoment.lean",
+    "origin": "barycenter-parity/DualMoment.lean",
+    "sha256": "6395cef1dc18a0d66d3839b92c268d4a35be3fc9dea156de893e345a9498eb5b",
+    "deps": [
+      "FullRows"
+    ]
+  },
+  "DualWitness": {
+    "file": "DualWitness.lean",
+    "origin": "barycenter-parity/DualWitness.lean",
+    "sha256": "3fbf69058fbb51d2f32e863de91c7d8279bd4c473c3ae032f1a12e03d4912978",
+    "deps": [
+      "DualMoment"
+    ]
+  },
+  "DualRows": {
+    "file": "DualRows.lean",
+    "origin": "barycenter-parity/DualRows.lean",
+    "sha256": "faf432efc88bfd6dfd40e66a783ce375fc57ec3c3a7677036c6e275b80db7741",
+    "deps": [
+      "DualWitness"
+    ]
+  },
+  "PrimeTower": {
+    "file": "PrimeTower.lean",
+    "origin": "barycenter/PrimeTower.lean",
+    "sha256": "aaae79cf6450ec76909a66ad71ddd63386d7774b70f0f0d88b26ab4c39571621",
+    "deps": [
+      "RowSpectrum"
+    ]
+  },
+  "IntegerCube": {
+    "file": "IntegerCube.lean",
+    "origin": "barycenter-p2/IntegerCube.lean",
+    "sha256": "b4ff6ad1aefc6489f9445c77ac860b4401dee51d804aeb165877bc36766765f5",
+    "deps": [
+      "Quantitative"
+    ]
+  },
+  "UnwrapCube": {
+    "file": "UnwrapCube.lean",
+    "origin": "barycenter-p2/UnwrapCube.lean",
+    "sha256": "ef55c032420842e4351ce37a8e0d965d427a2a6c314d778f0965cb78b2141190",
+    "deps": [
+      "IntegerCube"
+    ]
+  },
+  "CubeLift": {
+    "file": "CubeLift.lean",
+    "origin": "barycenter-p2/CubeLift.lean",
+    "sha256": "af843ca8216936ad04bc469028edb807e95cfe41822e8c700e12ff60844bd427",
+    "deps": [
+      "UnwrapCube"
+    ]
+  },
+  "VariableScale": {
+    "file": "VariableScale.lean",
+    "origin": "barycenter-p2/VariableScale.lean",
+    "sha256": "d281a738d63077a93d717400723d3a2a62e3c488640b379a69d9dd993c0e5964",
+    "deps": [
+      "CorrectedWindows"
+    ]
+  },
+  "ShortInput": {
+    "file": "ShortInput.lean",
+    "origin": "barycenter-p2/ShortInput.lean",
+    "sha256": "832e0c4a7e4b832dee0bd71ab72ed1f8abfa39afbc1a94a1b18739b3bdd077fc",
+    "deps": [
+      "CubeLift",
+      "VariableScale",
+      "PolyWindows"
+    ]
+  },
+  "ShortScale": {
+    "file": "ShortScale.lean",
+    "origin": "barycenter-p2/ShortScale.lean",
+    "sha256": "893f7207be011c9731316c06bcff50ba6107132ca74bc3f26dce25d353cb6ee5",
+    "deps": [
+      "ShortInput"
+    ]
+  },
+  "IntervalEstimate": {
+    "file": "IntervalEstimate.lean",
+    "origin": "barycenter-p2/IntervalEstimate.lean",
+    "sha256": "a5b2bc0224f56267734e9e681f582db9c3a33fcd9bb15325a9c00ad8e8d081c4",
+    "deps": [
+      "ShortScale"
+    ]
+  },
+  "EveryLevel": {
+    "file": "EveryLevel.lean",
+    "origin": "barycenter-p2/EveryLevel.lean",
+    "sha256": "2f0b9236829d36ceccdecb5d858ba3d36ab1db77a525049d11d7403ef2772fa1",
+    "deps": [
+      "IntervalEstimate",
+      "ParityCore"
+    ]
+  },
+  "WindowCorrelation": {
+    "file": "WindowCorrelation.lean",
+    "origin": "barycenter-p2/WindowCorrelation.lean",
+    "sha256": "dc94a943ffd82e728bc80bc46ef9a820478d1f982dbec295bb3756e75db7656d",
+    "deps": [
+      "GridCorrelation",
+      "PolyWindows"
+    ]
+  },
+  "IntervalBridge": {
+    "file": "IntervalBridge.lean",
+    "origin": "barycenter-p2/IntervalBridge.lean",
+    "sha256": "c8d4541aaa632c346318733aaf7500f05285897856c8062f6f1f4218452f2295",
+    "deps": [
+      "EveryLevel",
+      "WindowCorrelation",
+      "ExactFlowRoots"
+    ]
+  },
+  "LocalCorrelation": {
+    "file": "LocalCorrelation.lean",
+    "origin": "barycenter-p2/LocalCorrelation.lean",
+    "sha256": "88fb59f3be6e7cb977a8ae076456e62c00251fe2db82c7e403f812fd98cba568",
+    "deps": [
+      "PureCorrelation"
+    ]
+  },
+  "LocalPartners": {
+    "file": "LocalPartners.lean",
+    "origin": "barycenter-p2rows/LocalPartners.lean",
+    "sha256": "93700717fd0ba3950df2b151a2040c542e14801e6055abc26149cbc0fdf10cc2",
+    "deps": [
+      "PartnerCore"
+    ]
+  },
+  "MovingWindows": {
+    "file": "MovingWindows.lean",
+    "origin": "barycenter-p2rows/MovingWindows.lean",
+    "sha256": "a4a5527c0221f32fa10c3ea91dea5bd25cff14ea98153d8e648d7d6179eec82c",
+    "deps": [
+      "LocalPartners"
+    ]
+  },
+  "PrimeExits": {
+    "file": "PrimeExits.lean",
+    "origin": "barycenter/PrimeExits.lean",
+    "sha256": "3c2fd9f62368e66974dd4a9e37ee794a4fe035a517f4923b8c5acde4133b8980",
+    "deps": [
+      "PrimeTower",
+      "PrimeIntervals"
+    ]
+  },
+  "ForestMass": {
+    "file": "ForestMass.lean",
+    "origin": "barycenter-p2/ForestMass.lean",
+    "sha256": "9a4ccac1391b933827f2486edbf1343cda017f751ad80877bb5f3f6094f77276",
+    "deps": [
+      "PrimeAlignment",
+      "ExactFlowRoots"
+    ]
+  },
+  "ForestTail": {
+    "file": "ForestTail.lean",
+    "origin": "barycenter-p2/ForestTail.lean",
+    "sha256": "56294951692b82c44bcca10be2f4b25cebceffb5d8fe98464b6e4440ad0e49bb",
+    "deps": [
+      "ForestMass"
+    ]
+  },
+  "ForestCover": {
+    "file": "ForestCover.lean",
+    "origin": "barycenter-p2/ForestCover.lean",
+    "sha256": "e834c8d4b400833e8f7362939dd9b084875ec1eff59089fa229458af05b92ba7",
+    "deps": [
+      "ForestTail"
+    ]
+  },
+  "ForestRoots": {
+    "file": "ForestRoots.lean",
+    "origin": "barycenter-p2/ForestRoots.lean",
+    "sha256": "570076f1847c2a6c564945b79bd58fba24020da0f6b4abf3782e1a089b16340e",
+    "deps": [
+      "ForestCover",
+      "IntervalBridge"
+    ]
+  },
+  "TowerMoment": {
+    "file": "TowerMoment.lean",
+    "origin": "barycenter/TowerMoment.lean",
+    "sha256": "e6fa360ce708764d49a39b8bc9aeb0a6fe6884165cdf793ce793adceb16a122c",
+    "deps": []
+  },
+  "FiniteCases": {
+    "file": "FiniteCases.lean",
+    "origin": "barycenter-p2/FiniteCases.lean",
+    "sha256": "b666a23387f233f8366c688426dfead1d35e90c0c45d0d3a41e4ee476c5c340b",
+    "deps": [
+      "TwoPrimes"
+    ]
+  },
+  "TowerKernel": {
+    "file": "TowerKernel.lean",
+    "origin": "barycenter/TowerKernel.lean",
+    "sha256": "96827f5f53a6d42567d55cb4c6a4fde60e9bf6d5469892f66494305a7667b42f",
+    "deps": [
+      "TowerMoment"
+    ]
+  },
+  "TowerBridge": {
+    "file": "TowerBridge.lean",
+    "origin": "barycenter/TowerBridge.lean",
+    "sha256": "3e44c92ec4cc56a87d6b714f5f7145efed40c74f6425b8d2efb89eae161683f5",
+    "deps": [
+      "TowerKernel",
+      "PrimeExits"
+    ]
+  },
+  "DisjointReplies": {
+    "file": "DisjointReplies.lean",
+    "origin": "barycenter-p2rows/DisjointReplies.lean",
+    "sha256": "33137b267f119805686c7bbbda70b80055d1fa16fc8c1b78e5627c6c05daa17d",
+    "deps": [
+      "MovingWindows"
+    ]
+  },
+  "MaskPower": {
+    "file": "MaskPower.lean",
+    "origin": "barycenter-parity/MaskPower.lean",
+    "sha256": "5f8b234436e7dfbb0b8e4a52c7785a687d61194448f4614f81883c0e024ff398",
+    "deps": [
+      "BoostPower"
+    ]
+  },
+  "MaskKernel": {
+    "file": "MaskKernel.lean",
+    "origin": "barycenter-parity/MaskKernel.lean",
+    "sha256": "a509e9aa43cad061d3232d3ce1eaa6b01943518e47c5ed1612e4c5c40332572e",
+    "deps": [
+      "PrimeParents"
+    ]
+  },
+  "MaskSlice": {
+    "file": "MaskSlice.lean",
+    "origin": "barycenter-parity/MaskSlice.lean",
+    "sha256": "8b469c98e7f7863c63c59c6933e1a6a6aa43439d4afa5a95ffd0d573ed623d49",
+    "deps": [
+      "MaskKernel"
+    ]
+  },
+  "MaskLane": {
+    "file": "MaskLane.lean",
+    "origin": "barycenter-parity/MaskLane.lean",
+    "sha256": "588fb49d9b9d5dc67e6eae01baeca68bd460b03aefdeb1c91fffd139ec38ca0a",
+    "deps": [
+      "MaskSlice"
+    ]
+  },
+  "MaskBase": {
+    "file": "MaskBase.lean",
+    "origin": "barycenter-parity/MaskBase.lean",
+    "sha256": "1e08d8a201a2f9864188e214edcd243c4e2f78dd9b9512a52d6139be495bdaa8",
+    "deps": [
+      "MaskLane"
+    ]
+  },
+  "MaskLevels": {
+    "file": "MaskLevels.lean",
+    "origin": "barycenter-parity/MaskLevels.lean",
+    "sha256": "8315ab7aec0f666309c7294c50033079da2a559d2f631768808d5752a2b15e68",
+    "deps": [
+      "MaskKernel"
+    ]
+  },
+  "MaskShift": {
+    "file": "MaskShift.lean",
+    "origin": "barycenter-parity/MaskShift.lean",
+    "sha256": "b75907e323e61d4ededd206432a7116bab9db080991cbdedb936309dbce365b8",
+    "deps": [
+      "MaskSlice"
+    ]
+  },
+  "MaskRect": {
+    "file": "MaskRect.lean",
+    "origin": "barycenter-parity/MaskRect.lean",
+    "sha256": "c0f2ee06418927d128cbc79824f9c087c492b601ca629092b7edc7421c5a8fba",
+    "deps": [
+      "MaskLevels",
+      "MaskShift",
+      "RankPrime",
+      "BoostRect"
+    ]
+  },
+  "MaskSum": {
+    "file": "MaskSum.lean",
+    "origin": "barycenter-parity/MaskSum.lean",
+    "sha256": "b10a50c7eb0ab03384e39d6f9b028ece0c27588495dda99c993f4224b339ebb0",
+    "deps": [
+      "MaskLane",
+      "MaskRect"
+    ]
+  },
+  "MaskReject": {
+    "file": "MaskReject.lean",
+    "origin": "barycenter-parity/MaskReject.lean",
+    "sha256": "ed2cf5392c3b8d16eda7d45c1dd0811857987093da8f2130be8b8428787293aa",
+    "deps": [
+      "MaskBase",
+      "MaskSum"
+    ]
+  },
+  "MaskIncoming": {
+    "file": "MaskIncoming.lean",
+    "origin": "barycenter-parity/MaskIncoming.lean",
+    "sha256": "80e2e29358ae5f3a932c5cea15c5fa46601bc4581ff05a9baf1bdb61e5472f05",
+    "deps": [
+      "MaskPower",
+      "MaskReject"
+    ]
+  },
+  "MaskWitness": {
+    "file": "MaskWitness.lean",
+    "origin": "barycenter-parity/MaskWitness.lean",
+    "sha256": "d5bea616abbc9f74d75e34b7c5807fb89f9eedc5fa57268affc7726afd3f52d0",
+    "deps": [
+      "MaskIncoming"
+    ]
+  },
+  "MaskResult": {
+    "file": "MaskResult.lean",
+    "origin": "barycenter-parity/MaskResult.lean",
+    "sha256": "04da614612a5e1f3bd182249f575e6b13fdc784577070f70bc9b17cdcb508020",
+    "deps": [
+      "MaskWitness"
+    ]
+  },
+  "SingleCorrelation": {
+    "file": "SingleCorrelation.lean",
+    "origin": "barycenter-p2/SingleCorrelation.lean",
+    "sha256": "a05c14e71d65f4baf8cedd085710095305823ec974170465453d39ffbf5a4748",
+    "deps": [
+      "WindowCorrelation",
+      "LocalCorrelation"
+    ]
+  },
+  "LargeLift": {
+    "file": "LargeLift.lean",
+    "origin": "barycenter-p2/LargeLift.lean",
+    "sha256": "3965ea472a1786fbe887e4e3f5e672ef5f8fc122c8d3aefda42eba39b5e48928",
+    "deps": [
+      "SingleCorrelation"
+    ]
+  },
+  "ScaledLift": {
+    "file": "ScaledLift.lean",
+    "origin": "barycenter-p2/ScaledLift.lean",
+    "sha256": "11f94c6e167741a2466833da62f3673f0080ac7f1d1f62da6ac78b21222974ed",
+    "deps": [
+      "LargeLift"
+    ]
+  },
+  "TowerDistance": {
+    "file": "TowerDistance.lean",
+    "origin": "barycenter/TowerDistance.lean",
+    "sha256": "759dfaa47e98ef527c0d3523adcd736f01baa2e4b2ac5faf80791c71c354fab1",
+    "deps": [
+      "TowerKernel"
+    ]
+  },
+  "MaskFaces": {
+    "file": "MaskFaces.lean",
+    "origin": "barycenter-p2/MaskFaces.lean",
+    "sha256": "a8f4170594eccdfa9c0a4d5a0449963f582850c26db0cdbf48d98dacaf83bc88",
+    "deps": [
+      "MaskKernel",
+      "Quantitative"
+    ]
+  },
+  "MaskWide": {
+    "file": "MaskWide.lean",
+    "origin": "barycenter-parity/MaskWide.lean",
+    "sha256": "f641ff3799bdf0e632702b06765a85d1e31b8e947d5849d71b63071d0a944c01",
+    "deps": [
+      "MaskKernel"
+    ]
+  },
+  "MaskThreshold": {
+    "file": "MaskThreshold.lean",
+    "origin": "barycenter-parity/MaskThreshold.lean",
+    "sha256": "b29e08727a60e02b7bfb2615d6ea218da0a769439bc024dfaa23d938fbbf1113",
+    "deps": [
+      "MaskKernel"
+    ]
+  },
+  "MaskBridge": {
+    "file": "MaskBridge.lean",
+    "origin": "barycenter-parity/MaskBridge.lean",
+    "sha256": "4f3bd716d5ca56e9c88df962a0e1e6c90da001b1a5122607a848c31ae4055c61",
+    "deps": [
+      "MaskWide",
+      "MaskThreshold",
+      "MaskRect"
+    ]
+  },
+  "FreshRoutes": {
+    "file": "FreshRoutes.lean",
+    "origin": "barycenter-p2rows/FreshRoutes.lean",
+    "sha256": "7e589766ee8bcb99191492b81a7d90830f70bd8076ea2c8c8d7870afffaea106",
+    "deps": [
+      "DisjointReplies"
+    ]
+  },
+  "MaskComplete": {
+    "file": "MaskComplete.lean",
+    "origin": "barycenter-p2/MaskComplete.lean",
+    "sha256": "acbb3b9e1e6df593f7bb1331757d2d23cb830e04d44ee581e540710921e67e44",
+    "deps": [
+      "MaskFaces"
+    ]
+  },
+  "MaskBound": {
+    "file": "MaskBound.lean",
+    "origin": "barycenter-p2/MaskBound.lean",
+    "sha256": "a4627f86d157b014092d7e32d1db306f06aa8051555fccdbe524f03505fa3ef1",
+    "deps": [
+      "MaskComplete"
+    ]
+  },
+  "MaskDownstream": {
+    "file": "MaskDownstream.lean",
+    "origin": "barycenter-parity/MaskDownstream.lean",
+    "sha256": "1ab6bb36adcd6b0f4d189e963bb690b67a2d08a6f6e284ccbe8855535618d62b",
+    "deps": [
+      "MaskResult",
+      "MaskBridge"
+    ]
+  },
+  "MaskLift": {
+    "file": "MaskLift.lean",
+    "origin": "barycenter-parity/MaskLift.lean",
+    "sha256": "6753de7214db6b06a4f54c39492fe5d917dc2fee613041633bab96ef2c5c7a57",
+    "deps": [
+      "MaskBridge",
+      "ScaledLift"
+    ]
+  },
+  "ChoiceTree": {
+    "file": "ChoiceTree.lean",
+    "origin": "barycenter-p2rows/ChoiceTree.lean",
+    "sha256": "e20cadb7c634b4b95101f5388a586f62da843edb7e3403b918a121c82af29e66",
+    "deps": [
+      "FreshRoutes"
+    ]
+  },
+  "LogCorrelation": {
+    "file": "LogCorrelation.lean",
+    "origin": "barycenter-p2/LogCorrelation.lean",
+    "sha256": "446bb2939f6cd9b9ea6b60c30d489e3b3d05eb6f839d1911927c795145ecdc3c",
+    "deps": [
+      "SingleCorrelation"
+    ]
+  },
+  "TowerSieve": {
+    "file": "TowerSieve.lean",
+    "origin": "barycenter/TowerSieve.lean",
+    "sha256": "4720da9336b95ba693d3afb3fe683848d3f44e8fc3d83e350acd27d8818d4333",
+    "deps": [
+      "TowerKernel"
+    ]
+  },
+  "TowerDistribution": {
+    "file": "TowerDistribution.lean",
+    "origin": "barycenter/TowerDistribution.lean",
+    "sha256": "a0faef9fb7d6490f1c23a37383bca4cbb1972a8fea510c70842954d33a6d57f8",
+    "deps": [
+      "TowerSieve"
+    ]
+  },
+  "EightRoots": {
+    "file": "EightRoots.lean",
+    "origin": "barycenter-p2rows/EightRoots.lean",
+    "sha256": "4c5481748b8403d0d2e71ef683efa36d0ca47a08ae95fe331344c0a484cf904b",
+    "deps": [
+      "ChoiceTree"
+    ]
+  },
+  "BinaryCorrelation": {
+    "file": "BinaryCorrelation.lean",
+    "origin": "barycenter-p2/BinaryCorrelation.lean",
+    "sha256": "de823778a08d81c2136c02efab65d0d1e6fe90674813e3be8e59a23f705517ef",
+    "deps": [
+      "LogCorrelation"
+    ]
+  },
+  "SharedState": {
+    "file": "SharedState.lean",
+    "origin": "barycenter-p2/SharedState.lean",
+    "sha256": "333c185d5466d0046157abee3f92e67810c255604e68a4ca73de052c42053109",
+    "deps": [
+      "ForestRoots"
+    ]
+  },
+  "SharedForest": {
+    "file": "SharedForest.lean",
+    "origin": "barycenter-p2/SharedForest.lean",
+    "sha256": "3f1b16adbc3d57c4ccae4431e2b15532a888d9049e7416e8618cc2b53a55e8ee",
+    "deps": [
+      "SharedState"
+    ]
+  },
+  "MaskWindows": {
+    "file": "MaskWindows.lean",
+    "origin": "barycenter-parity/MaskWindows.lean",
+    "sha256": "a9d70883cb421365ea33fa7865e5bfadaed611c3de716f1b01bb3a1de28b53b4",
+    "deps": [
+      "MaskBound",
+      "MaskLift",
+      "MaskDownstream"
+    ]
+  },
+  "MaskInterval": {
+    "file": "MaskInterval.lean",
+    "origin": "barycenter-parity/MaskInterval.lean",
+    "sha256": "1ea6a386a2778aaac625202d025b4938ec9828797b180aa7d9b154c6fdfec721",
+    "deps": [
+      "IntervalEstimate",
+      "MaskWindows"
+    ]
+  },
+  "TowerResidues": {
+    "file": "TowerResidues.lean",
+    "origin": "barycenter/TowerResidues.lean",
+    "sha256": "af551a362d2040f4d0f4af01041f4e255b58fc0ac23cb8cab633a3388ce68208",
+    "deps": [
+      "TowerDistance",
+      "TowerDistribution"
+    ]
+  },
+  "TowerCollision": {
+    "file": "TowerCollision.lean",
+    "origin": "barycenter/TowerCollision.lean",
+    "sha256": "4179b1d5053b991525866d7850b3bcd4ff1fae5aa819fcdac48bb0bad89b066c",
+    "deps": [
+      "TowerResidues"
+    ]
+  },
+  "TenTest": {
+    "file": "TenTest.lean",
+    "origin": "barycenter-parity/TenTest.lean",
+    "sha256": "c687e6d36c84f3dc62c153df6e5edd04c7046f3ecf8205817de122ea878e26a3",
+    "deps": [
+      "RowBox"
+    ]
+  },
+  "TenSampler": {
+    "file": "TenSampler.lean",
+    "origin": "barycenter-parity/TenSampler.lean",
+    "sha256": "fe3da5fd5c1dd1dfa55090160d01367902ba1da43315456fe77a9823a36815fb",
+    "deps": [
+      "TenTest",
+      "NineCut"
+    ]
+  },
+  "TenSieve": {
+    "file": "TenSieve.lean",
+    "origin": "barycenter-parity/TenSieve.lean",
+    "sha256": "2c6281c875b7b741afa1123eb86db080dca4f0cf510e4ef380ec3d48289536bd",
+    "deps": [
+      "TenTest"
+    ]
+  },
+  "TenLog": {
+    "file": "TenLog.lean",
+    "origin": "barycenter-parity/TenLog.lean",
+    "sha256": "2fcc4889bc2db61b24510b372322fe1c1aea5fddd9a8e974136bae1b3ff709b3",
+    "deps": [
+      "RowLog",
+      "AnalyticNumberTheory.PrimeDistribution.Chebyshev",
+      "TenSieve"
+    ]
+  },
+  "TenCount": {
+    "file": "TenCount.lean",
+    "origin": "barycenter-parity/TenCount.lean",
+    "sha256": "57d221ab7d9784d8751b54465bab4865e979e5e5dc8b32bc4f6ef3c22ce24ad5",
+    "deps": [
+      "TenSampler",
+      "TenLog",
+      "NineCount"
+    ]
+  },
+  "TenPower": {
+    "file": "TenPower.lean",
+    "origin": "barycenter-parity/TenPower.lean",
+    "sha256": "f52b0ed104ae57401ac7f101d3e58ed329667733ba2fe19b6e14e3729ae782c6",
+    "deps": [
+      "BoostPower",
+      "TenCount"
+    ]
+  },
+  "TenSeries": {
+    "file": "TenSeries.lean",
+    "origin": "barycenter-parity/TenSeries.lean",
+    "sha256": "058ea993c7b846862deec18312ff4d074aae891e8b51c26c2fec866bc8c0f94b",
+    "deps": [
+      "RowLog",
+      "TwoPrimes"
+    ]
+  },
+  "TenBinary": {
+    "file": "TenBinary.lean",
+    "origin": "barycenter-parity/TenBinary.lean",
+    "sha256": "9fba45b430bd9987196a34dc9d0660e2b6d371749a9d59548c3f668c35a1db3a",
+    "deps": [
+      "TwoPrimes"
+    ]
+  },
+  "TenSupply": {
+    "file": "TenSupply.lean",
+    "origin": "barycenter-parity/TenSupply.lean",
+    "sha256": "068a7ba092d9122cd47c1ee938d8117ed6a03ad5c1f0952cbb2d3dc3206d9161",
+    "deps": [
+      "TenSeries",
+      "TenBinary",
+      "MaskReject"
+    ]
+  },
+  "TenRows": {
+    "file": "TenRows.lean",
+    "origin": "barycenter-parity/TenRows.lean",
+    "sha256": "890c229e2db854c8bc9a379c87316d0a89c72d8176388bb098ad23e5fb665c5c",
+    "deps": [
+      "TenPower",
+      "TenSupply",
+      "MaskWitness"
+    ]
+  },
+  "TenInterval": {
+    "file": "TenInterval.lean",
+    "origin": "barycenter-parity/TenInterval.lean",
+    "sha256": "d885d075c0b6cbbf9a7a51040d29b42a433d21b510569023ac6b45fdf13d686d",
+    "deps": [
+      "MaskInterval",
+      "TenRows"
+    ]
+  },
+  "TenUpper": {
+    "file": "TenUpper.lean",
+    "origin": "barycenter-parity/TenUpper.lean",
+    "sha256": "7dbf52034261e63b3a6b524496f3a88a10a670eef86623131e555de61835a81e",
+    "deps": [
+      "TenSupply",
+      "RowCount"
+    ]
+  },
+  "TenRefined": {
+    "file": "TenRefined.lean",
+    "origin": "barycenter-parity/TenRefined.lean",
+    "sha256": "c33f342e4bb7e1cfd4e80b6369252e5f310031cceab597cc604887daa5866e1b",
+    "deps": [
+      "TenUpper",
+      "BoostPower",
+      "TenCount"
+    ]
+  },
+  "TenMass": {
+    "file": "TenMass.lean",
+    "origin": "barycenter-parity/TenMass.lean",
+    "sha256": "31bed47bbeb9d9332e901912f61a6febe18c2e78dbd5b8c7d8ab4b9cf42a94f6",
+    "deps": [
+      "TenRows",
+      "TenRefined"
+    ]
+  },
+  "TenRatio": {
+    "file": "TenRatio.lean",
+    "origin": "barycenter-parity/TenRatio.lean",
+    "sha256": "4a2f87a3306cef4058dd2a342c01936a9833959fbaf13303b7332d29f6218aab",
+    "deps": [
+      "TenInterval",
+      "TenMass"
+    ]
+  },
+  "TowerLayer": {
+    "file": "TowerLayer.lean",
+    "origin": "barycenter/TowerLayer.lean",
+    "sha256": "94420e8f9bdf697d218b14ac3896d68b954458bf631458fae3a0b32f7ad7ea68",
+    "deps": [
+      "TowerBridge",
+      "TowerCollision"
+    ]
+  },
+  "DenseCore": {
+    "file": "DenseCore.lean",
+    "origin": "barycenter-parity/DenseCore.lean",
+    "sha256": "21785a98fc3a4c490a4391bc5cdbb3667bbdeefed4c73635644c5257c63b2698",
+    "deps": [
+      "MaskInterval"
+    ]
+  },
+  "DenseCube": {
+    "file": "DenseCube.lean",
+    "origin": "barycenter-parity/DenseCube.lean",
+    "sha256": "63f09671cbe8afb7ce8c61e2dc6fd8f6a03f24fcdc645da5c0e050c6185983a4",
+    "deps": [
+      "DenseCore"
+    ]
+  },
+  "DenseRect": {
+    "file": "DenseRect.lean",
+    "origin": "barycenter-parity/DenseRect.lean",
+    "sha256": "d9149420f17d9503d31dd6d607584d3d5bc001401baaa589c3eb3ce001486acd",
+    "deps": [
+      "DenseCube"
+    ]
+  },
+  "DenseFail": {
+    "file": "DenseFail.lean",
+    "origin": "barycenter-parity/DenseFail.lean",
+    "sha256": "d03701a23bdd72db601153c4468db660e7316c064e22a240893454c9a078a2e9",
+    "deps": [
+      "DenseRect"
+    ]
+  },
+  "DenseRows": {
+    "file": "DenseRows.lean",
+    "origin": "barycenter-parity/DenseRows.lean",
+    "sha256": "5cb9be64dc595a7298b182745f3bcdadbe099c4c38bfdb2675a2c8761bf8c8f7",
+    "deps": [
+      "DenseFail"
+    ]
+  },
+  "DenseResult": {
+    "file": "DenseResult.lean",
+    "origin": "barycenter-parity/DenseResult.lean",
+    "sha256": "838bbcecff506d31a3fda26ab65c4d779001a030359282469a12f9a48a70ec82",
+    "deps": [
+      "DenseRows"
+    ]
+  },
+  "DenseFraction": {
+    "file": "DenseFraction.lean",
+    "origin": "barycenter-parity/DenseFraction.lean",
+    "sha256": "4a60a287dda3f782e57b8462155d30f1f7f5fc127285a064fb425ce4cea00845",
+    "deps": [
+      "DenseResult",
+      "TenUpper"
+    ]
+  },
+  "DenseCommon": {
+    "file": "DenseCommon.lean",
+    "origin": "barycenter-parity/DenseCommon.lean",
+    "sha256": "f10d3224e7119239577a2cacc5bb3fba6cefb364be640f7cd5dccba17306c529",
+    "deps": [
+      "DenseFraction"
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=RoughFourier
+sha256=38b4ad902b6b17ad1314103da99bb2889256801a152a66a7ee628c7cb62571fc
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Triple.level_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Triple.rough_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Triple.primes_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]

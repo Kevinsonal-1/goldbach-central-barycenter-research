@@ -1,0 +1,18 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=BinaryCorrelation
+sha256=de823778a08d81c2136c02efab65d0d1e6fe90674813e3be8e59a23f705517ef
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Correlation.inclusive_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.binary_subdivision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.binary_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.internal_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.internal_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.binary_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.binary_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.fixed_of_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.fourth_of_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.binary_iff_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.binary_iff_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.binary_iff_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.dyadic_of_binary' depends on axioms: [propext, Classical.choice, Quot.sound]

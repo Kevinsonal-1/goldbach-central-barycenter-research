@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=BoostWitness
+sha256=2bc0f0534bbeb7398792d97b0ff2bd3e26c5f5a44df92a6e3ce6cd11c9d75cf2
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.RowEight.Boost.parent_info' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowEight.Boost.witness_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,10 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=ParityCapacity
+sha256=813e711ec0e70364049c1ee95f4be38eea0bf23b47c67a29f7fe685b2b9e1c6a
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Parity.excess_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.capacity_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.capacity_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.capacity_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.repeated_gap' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,14 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=MovingWindows
+sha256=a4a5527c0221f32fa10c3ea91dea5bd25cff14ea98153d8e648d7d6179eec82c
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.PartnerCore.oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.PartnerCore.lateral_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.PartnerCore.side_test_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.PartnerCore.selected_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.PartnerCore.exact_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.PartnerCore.two_sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.PartnerCore.all_windows_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.PartnerCore.moving_windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.PartnerCore.all_primes' depends on axioms: [propext, Classical.choice, Quot.sound]

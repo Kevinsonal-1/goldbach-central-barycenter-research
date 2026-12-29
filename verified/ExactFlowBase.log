@@ -1,0 +1,8 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=ExactFlowBase
+sha256=d73ef7005688311787e4e94ef865425a12185e30064c2267d66e72272067c8db
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.ExactFlow.sparse_holes'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ExactFlow.full_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ExactFlow.live_info' depends on axioms: [propext, Classical.choice, Quot.sound]

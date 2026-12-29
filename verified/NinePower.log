@@ -1,0 +1,6 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=NinePower
+sha256=01396fffc2b75f54d85724c8f1bcd6b7f9699ab4e844deb06477b21f246f2479
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.RowEight.Nine.power_rule' depends on axioms: [propext, Classical.choice, Quot.sound]

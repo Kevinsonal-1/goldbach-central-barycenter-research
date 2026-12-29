@@ -1,0 +1,16 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=ChenLocal
+sha256=267e1a8109c4ce08aff54d4b059c6113f2c6c9c34ea0016fa041c72da9cdc24c
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Chen.tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.atom_est' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.atom_more' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.swapped_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.atom_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.model_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.model_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.base_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.sharpen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.price_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.relative_board' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,12 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=TenInterval
+sha256=d885d075c0b6cbbf9a7a51040d29b42a433d21b510569023ac6b45fdf13d686d
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.RowEight.Ten.series_strength' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowEight.Ten.regular_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowEight.Ten.ten_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ShiftMatrix.Ten.cost_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ShiftMatrix.ten_of_forecast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ShiftMatrix.windows_ten_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ShiftMatrix.interval_ten_rows' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=NineResult
+sha256=038de8dc1115d1f120efdacd0bb5e8d0703603080761ef84b0a88d3f7e19fd75
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.RowEight.Nine.nine_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowEight.Nine.factor_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowEight.Nine.prime_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowEight.Nine.prime_rows' depends on axioms: [propext, Classical.choice, Quot.sound]

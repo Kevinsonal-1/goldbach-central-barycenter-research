@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=ExactFlowBands
+sha256=de185159ddcac1a61c201fdcdb80e6cab00a69477cf160750c1233dc37320f3f
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.ExactFlow.onward_fact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ExactFlow.many_of_plenty' depends on axioms: [propext, Classical.choice, Quot.sound]

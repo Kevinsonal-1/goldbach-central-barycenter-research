@@ -1,0 +1,5 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=AnalyticNumberTheory.PrimeDistribution.ArithmeticProgressions
+sha256=1b825b9ec4442c5f3a088e9977e65aaf67562936df3af39a1d2d75c2d6ff22ba
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0

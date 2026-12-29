@@ -1,0 +1,8 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=P2Robust
+sha256=019cdfb79f6bbbabfc3c91b175423853cda212830702acbc26e75a7b9d7a7f56
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.P2.plentiful_robust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.P2.all_robust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.P2.near_robust' depends on axioms: [propext, Classical.choice, Quot.sound]

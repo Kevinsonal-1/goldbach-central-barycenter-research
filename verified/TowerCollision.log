@@ -1,0 +1,14 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=TowerCollision
+sha256=4179b1d5053b991525866d7850b3bcd4ff1fae5aa819fcdac48bb0bad89b066c
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.TowerMoment.next_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.TowerMoment.next_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.TowerMoment.clash_rare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.TowerMoment.lift_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.TowerMoment.branch_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.TowerMoment.branch_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.TowerMoment.branch_rare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.TowerMoment.lift_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.TowerMoment.bound_drop' depends on axioms: [propext, Classical.choice, Quot.sound]

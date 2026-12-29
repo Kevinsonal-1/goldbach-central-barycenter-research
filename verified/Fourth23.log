@@ -1,0 +1,18 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=Fourth23
+sha256=5d3041ee90f021e24f0983100cb2fca7f98be0d2ce18c3593ca113258b4c0a7a
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Weighted.band_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Weighted.scorer_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Weighted.square_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Weighted.tally23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Weighted.row_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Weighted.select23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Weighted.stage23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Weighted.board23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Weighted.weak23_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Weighted.few_exceptions23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Weighted.every_shift23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Weighted.within_two23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Weighted.relative23' depends on axioms: [propext, Classical.choice, Quot.sound]

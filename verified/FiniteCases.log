@@ -1,0 +1,11 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=FiniteCases
+sha256=b666a23387f233f8366c688426dfead1d35e90c0c45d0d3a41e4ee476c5c340b
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.EndpointStudy.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.EndpointStudy.need_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.EndpointStudy.sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.EndpointStudy.sieve13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.EndpointStudy.mod3_screen' depends on axioms: [propext, Quot.sound]
+'Barycenter.EndpointStudy.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]

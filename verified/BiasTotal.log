@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=BiasTotal
+sha256=b59c59bbd28fc06dc546c2605f3d1d50cfc64cbbd4df1069cad534bcf91653b2
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Bias.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Bias.aggregate' depends on axioms: [propext, Classical.choice, Quot.sound]

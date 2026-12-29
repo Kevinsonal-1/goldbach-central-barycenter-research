@@ -1,0 +1,8 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=IntervalEstimate
+sha256=a5b2bc0224f56267734e9e681f582db9c3a33fcd9bb15325a9c00ad8e8d081c4
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Transfer.from_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Transfer.dyadic_from_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Transfer.poly_from_interval' depends on axioms: [propext, Classical.choice, Quot.sound]

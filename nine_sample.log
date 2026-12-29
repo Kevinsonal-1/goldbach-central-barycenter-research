@@ -1,0 +1,4 @@
+Scales (32, 64, 128, 256) row-branch cases 960
+Eligible prime positions checked 6252 with nonempty seats 3373
+Distinct ordered solutions 7209 positions with prime complement and solution 1401
+Checks apply to these finite samples only. No claim of eventual thresholds or uniformity.

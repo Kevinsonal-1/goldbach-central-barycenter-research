@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=P2Packing
+sha256=18a9c61de34ea63a070eb3a8460378dd88b54bbb8557224425d7b014e0bc677d
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.P2.support_info' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.P2.support_packing' depends on axioms: [propext, Classical.choice, Quot.sound]

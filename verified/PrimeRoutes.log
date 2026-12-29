@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=PrimeRoutes
+sha256=34617440f8c5c3b44e24e400d882d3acacb0474c5eade84dad80eca4a0e3df43
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Routes.common_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Routes.nearby_roots' depends on axioms: [propext, Classical.choice, Quot.sound]

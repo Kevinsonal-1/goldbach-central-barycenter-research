@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=NineValues
+sha256=1509941407fee32877f313bfc833177fbc5706406b0ed75bf2446e0ced78fdeb
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.RowEight.Nine.shifted_child' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowEight.Nine.parent_info' depends on axioms: [propext, Classical.choice, Quot.sound]

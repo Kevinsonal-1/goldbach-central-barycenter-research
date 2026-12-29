@@ -1,0 +1,31 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=FreshRoutes
+sha256=7e589766ee8bcb99191492b81a7d90830f70bd8076ea2c8c8d7870afffaea106
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Fresh.eventually_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.supports_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.alternative' depends on axioms: [propext, Quot.sound]
+'Barycenter.Fresh.refined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.options' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.forbidden_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.avoid_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.no_repeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.get_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.packet_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.history_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.log_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.more_space' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.more_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.advance_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.cumulative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.include_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.later' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.never_repeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.permanent_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.lanes_ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.disjoint_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.parallel' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,15 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=ChenSieve
+sha256=84ec66fd5a511bf00fe3480e86aee378638b256bf86d5dc73022adc78eb69a2b
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Chen.remD_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.remU_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.mesh_piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.mesh_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.up_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.down_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.room_peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.linear_ctrl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.upper_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.main_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

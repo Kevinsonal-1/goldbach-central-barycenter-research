@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=MaskComplete
+sha256=acbb3b9e1e6df593f7bb1331757d2d23cb830e04d44ee581e540710921e67e44
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.ShiftMatrix.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ShiftMatrix.face_factor' depends on axioms: [propext, Classical.choice, Quot.sound]

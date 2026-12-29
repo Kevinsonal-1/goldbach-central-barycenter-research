@@ -1,0 +1,33 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=PureCorrelation
+sha256=cc820eb66fba1af7f440a13cdb6f13b94ae9eb234923a8d993ee8f1cce1b4827
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Correlation.tone_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.tone_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.envelope_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.Envelope.hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.Envelope.localFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.density_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.pool_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.lamp_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.moment_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.moment_freq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.embed_freq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.gain_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.gross_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.costly_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.cheap_tone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.precise_wave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.level_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.cross_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.two_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.split_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.mangoldt_of_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.dyadic_of_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.pair_sum_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.odd_sum_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.gap_of_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.dyadic_of_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.even_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.even_third' depends on axioms: [propext, Classical.choice, Quot.sound]

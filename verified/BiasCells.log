@@ -1,0 +1,6 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=BiasCells
+sha256=2fe0fa10ce72d240a53cb9e3e107f0d3ce25f33d75113f63d7a2bf7efdbe452b
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Bias.cell_data' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=BiasFence
+sha256=f1106d28ef4c0ca121d00dfb36948fbfefd88c7ca4b96ca3ea6e6b13381d6946
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Bias.obstruct_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Bias.has_continuation' depends on axioms: [propext, Classical.choice, Quot.sound]

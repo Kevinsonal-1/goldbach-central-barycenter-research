@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=MaskKernel
+sha256=a509e9aa43cad061d3232d3ce1eaa6b01943518e47c5ed1612e4c5c40332572e
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.ShiftMatrix.square_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ShiftMatrix.bill_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

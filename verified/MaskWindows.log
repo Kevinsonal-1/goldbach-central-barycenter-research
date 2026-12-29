@@ -1,0 +1,9 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=MaskWindows
+sha256=a9d70883cb421365ea33fa7865e5bfadaed611c3de716f1b01bb3a1de28b53b4
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.ShiftMatrix.lift_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ShiftMatrix.windows_rectangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ShiftMatrix.windows_predicate_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ShiftMatrix.windows_prime_rows' depends on axioms: [propext, Classical.choice, Quot.sound]

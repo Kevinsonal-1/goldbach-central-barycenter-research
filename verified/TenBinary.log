@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=TenBinary
+sha256=9fba45b430bd9987196a34dc9d0660e2b6d371749a9d59548c3f668c35a1db3a
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.RowEight.Ten.mass_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowEight.Ten.regular_power' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=BoostPower
+sha256=a27ccbce4aab53053e69a234a400412a992e7916908d4d3ba20a18ec5a173f57
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.RowEight.Boost.power_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowEight.Boost.cancel_power' depends on axioms: [propext, Classical.choice, Quot.sound]

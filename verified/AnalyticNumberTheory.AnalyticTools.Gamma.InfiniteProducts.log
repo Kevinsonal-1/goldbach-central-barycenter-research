@@ -1,0 +1,5 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=AnalyticNumberTheory.AnalyticTools.Gamma.InfiniteProducts
+sha256=0ddd1e935ad7bb7ec06a53ce2fed8a93bf69ec5b4d564951e9d471c7bf7c7432
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0

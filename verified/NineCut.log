@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=NineCut
+sha256=4685320e3be18ca1a10d310aa3972d71f7ebf999f12c74697fb0c8192d37d430
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.RowEight.Nine.cut_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowEight.Nine.cut_off' depends on axioms: [propext, Classical.choice, Quot.sound]

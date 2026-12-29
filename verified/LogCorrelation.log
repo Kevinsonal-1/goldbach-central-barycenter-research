@@ -1,0 +1,15 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=LogCorrelation
+sha256=446bb2939f6cd9b9ea6b60c30d489e3b3d05eb6f839d1911927c795145ecdc3c
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Correlation.gain_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.gain_clamp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.log_of_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.depth_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.radius_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.wide_two_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.sharp_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.fixed_of_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.log_iff_fourth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Correlation.fixed_iff_prime' depends on axioms: [propext, Classical.choice, Quot.sound]

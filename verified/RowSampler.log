@@ -1,0 +1,6 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=RowSampler
+sha256=1a3b77e62f0b18e9fa729f245da6b0cbaa20801fd36452fc6de3d81b1898ad2a
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.RowEight.sampler_centered' depends on axioms: [propext, Classical.choice, Quot.sound]

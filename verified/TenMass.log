@@ -1,0 +1,9 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=TenMass
+sha256=31bed47bbeb9d9332e901912f61a6febe18c2e78dbd5b8c7d8ab4b9cf42a94f6
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.ShiftMatrix.singular_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ShiftMatrix.singular_choices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ShiftMatrix.singular_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ShiftMatrix.retained' depends on axioms: [propext, Classical.choice, Quot.sound]

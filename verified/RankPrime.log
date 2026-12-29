@@ -1,0 +1,12 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=RankPrime
+sha256=c576650c8c532d73f0ebe1be0a29f445be8c6828439384215e2113872b09c44b
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Rect.skew_energy_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Rect.factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Rect.product_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Rect.rank_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Rect.rank_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Rect.rank_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Rect.failure_rank' depends on axioms: [propext, Classical.choice, Quot.sound]

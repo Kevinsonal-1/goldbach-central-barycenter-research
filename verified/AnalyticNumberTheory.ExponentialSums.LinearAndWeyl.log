@@ -1,0 +1,5 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=AnalyticNumberTheory.ExponentialSums.LinearAndWeyl
+sha256=570a7ba0ba06842cca7d9855b4ea3f407cf277e2c9ee0529c7cba0e316c7bb78
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0

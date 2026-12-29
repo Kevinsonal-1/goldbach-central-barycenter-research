@@ -1,0 +1,11 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=TowerResidues
+sha256=af551a362d2040f4d0f4af01041f4e255b58fc0ac23cb8cab633a3388ce68208
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.TowerMoment.through_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.TowerMoment.loss_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.TowerMoment.weight_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.TowerMoment.charged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.TowerMoment.rare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.TowerMoment.rare_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]

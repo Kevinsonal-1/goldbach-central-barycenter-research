@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=ShortScale
+sha256=893f7207be011c9731316c06bcff50ba6107132ca74bc3f26dce25d353cb6ee5
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Transfer.exp_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Transfer.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]

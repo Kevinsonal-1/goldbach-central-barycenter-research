@@ -1,0 +1,14 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=FourthLocal
+sha256=736d75a09019f022e320512a040802f9118b04247cad83f340a91f1c45aa7a9f
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.LocalFourth.holes_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.LocalFourth.interval_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.LocalFourth.cell_progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.LocalFourth.cell_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.LocalFourth.cell_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.LocalFourth.section_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.LocalFourth.total_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.LocalFourth.measured_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.LocalFourth.true_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

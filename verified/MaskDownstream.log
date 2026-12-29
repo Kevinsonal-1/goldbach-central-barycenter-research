@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=MaskDownstream
+sha256=1ab6bb36adcd6b0f4d189e963bb690b67a2d08a6f6e284ccbe8855535618d62b
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.ShiftMatrix.predicate_of_rectangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ShiftMatrix.prime_of_rectangles' depends on axioms: [propext, Classical.choice, Quot.sound]

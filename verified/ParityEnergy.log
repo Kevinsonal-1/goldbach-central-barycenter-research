@@ -1,0 +1,10 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=ParityEnergy
+sha256=9a44e97a570695197f1cead6b8e40dac8cfb0eab76d5b2336173ad037aa50d76
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Parity.exact_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.offdiag_inequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.gap_of_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.count_of_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.failure_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]

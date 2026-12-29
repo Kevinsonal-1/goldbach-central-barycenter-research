@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=TenLog
+sha256=2fcc4889bc2db61b24510b372322fe1c1aea5fddd9a8e974136bae1b3ff709b3
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.RowEight.Ten.gain_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowEight.Ten.system_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

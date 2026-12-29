@@ -1,0 +1,6 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=NineClip
+sha256=2de7fc14641f1ec6825cbef409ce4e6956572ed77e8fc58531183c1b91362ed6
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.RowEight.Nine.clip_gain' depends on axioms: [propext, Classical.choice, Quot.sound]

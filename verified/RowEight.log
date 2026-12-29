@@ -1,0 +1,10 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=RowEight
+sha256=8f130e5f129a37268377af15e104fac15ebaec70259607e7865036ddee22c634
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.RowEight.series_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowEight.energy_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowEight.mass_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowEight.varying_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowEight.central_rows' depends on axioms: [propext, Classical.choice, Quot.sound]

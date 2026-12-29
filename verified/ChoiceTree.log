@@ -1,0 +1,29 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=ChoiceTree
+sha256=e20cadb7c634b4b95101f5388a586f62da843edb7e3403b918a121c82af29e66
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Fresh.level_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.level_membership' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.previous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.branch_injective' depends on axioms: [propext, Quot.sound]
+'Barycenter.Fresh.power_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.adequate_late' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.renew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.room_of_permits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.width_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.mask_works' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.complementary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.active_width' depends on axioms: [propext, Quot.sound]
+'Barycenter.Fresh.at_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.few_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.open_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.prepared_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.singleton_space' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.branch_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.universal_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.on_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.prior_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.read_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Fresh.diverged' depends on axioms: [propext, Classical.choice, Quot.sound]

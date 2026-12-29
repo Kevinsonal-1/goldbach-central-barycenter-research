@@ -1,0 +1,8 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=SharedForest
+sha256=3f1b16adbc3d57c4ccae4431e2b15532a888d9049e7416e8618cc2b53a55e8ee
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Forest.join_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Forest.same_routes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Forest.same_primes' depends on axioms: [propext, Classical.choice, Quot.sound]

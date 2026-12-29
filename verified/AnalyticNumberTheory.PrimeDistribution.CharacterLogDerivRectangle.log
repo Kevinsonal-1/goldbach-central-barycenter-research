@@ -1,0 +1,5 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=AnalyticNumberTheory.PrimeDistribution.CharacterLogDerivRectangle
+sha256=0581751839eb1e38ead211322de22cb36f5b5cf8ab89f306b3cb1707d564c2db
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0

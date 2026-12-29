@@ -1,0 +1,15 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=RectPrime
+sha256=f245d022a3e37332e4406f2423f1b5b96cf9df9061de0180a32c9b149384d69f
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Rect.skew_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Rect.all_slices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Rect.seats_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Rect.rough_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Rect.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Rect.upper_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Rect.rectangles4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Rect.some_cell4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Rect.true_in' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Rect.parity_saving' depends on axioms: [propext, Classical.choice, Quot.sound]

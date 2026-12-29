@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=UnwrapCube
+sha256=ef55c032420842e4351ce37a8e0d965d427a2a6c314d778f0965cb78b2141190
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Transfer.unpack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Transfer.slot_sum' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,8 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=BoostRows
+sha256=d7c5176fe163991885462bdb28f462f7b7d8a71e3f6d74c932276bc32b303748
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.RowEight.Boost.shortage_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowEight.Boost.failures_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowEight.Boost.not_short' depends on axioms: [propext, Classical.choice, Quot.sound]

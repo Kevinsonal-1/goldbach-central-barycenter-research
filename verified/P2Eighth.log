@@ -1,0 +1,21 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=P2Eighth
+sha256=12e4f30e0573d77f0476ce1f13391918df183d8e8b33258fed426d6d43e2147e
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Chen.Fine.good' depends on axioms: [propext, Quot.sound]
+'Barycenter.Chen.Fine.edges' does not depend on any axioms
+'Barycenter.Chen.Fine.path_secant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.Fine.a_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.Fine.b_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.Fine.linear_ctrl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.Fine.main_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.Fine.excess_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.Fine.deficit_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.Fine.penalty_limit' does not depend on any axioms
+'Barycenter.Chen.Fine.penalty_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.Fine.fuel_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.Fine.board2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.Fine.signal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.Fine.combined2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.Fine.explicit_two' depends on axioms: [propext, Classical.choice, Quot.sound]

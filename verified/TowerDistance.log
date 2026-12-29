@@ -1,0 +1,10 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=TowerDistance
+sha256=759dfaa47e98ef527c0d3523adcd736f01baa2e4b2ac5faf80791c71c354fab1
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.TowerMoment.square_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.TowerMoment.cost_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.TowerMoment.cost_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.TowerMoment.exclude_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.TowerMoment.conflict_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

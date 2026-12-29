@@ -1,0 +1,8 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=BiasGap
+sha256=ba125d91dcd040f925fe8db6e7240ce15153e455ec5c143c64ebad1943de0534
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Bias.eps_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Bias.ratio_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Bias.bias' depends on axioms: [propext, Classical.choice, Quot.sound]

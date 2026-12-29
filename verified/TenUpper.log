@@ -1,0 +1,8 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=TenUpper
+sha256=7dbf52034261e63b3a6b524496f3a88a10a670eef86623131e555de61835a81e
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.ShiftMatrix.overfull_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ShiftMatrix.whole_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ShiftMatrix.ratio_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,18 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=Fourth8
+sha256=42b943c6578c22cee68da8a519caa0cbd49566bfb6b2d1ca573e971e09b42a38
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Eight.all_levels8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Eight.band_mass8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Eight.scorer_lower8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Eight.tally8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Eight.row_cost8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Eight.select8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Eight.stage8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Eight.board8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Eight.weak8_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Eight.few_exceptions8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Eight.every_shift8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Eight.within_two8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Eight.relative8' depends on axioms: [propext, Classical.choice, Quot.sound]

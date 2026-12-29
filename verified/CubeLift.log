@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=CubeLift
+sha256=af843ca8216936ad04bc469028edb807e95cfe41822e8c700e12ff60844bd427
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Transfer.exact_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Transfer.volume' depends on axioms: [propext, Classical.choice, Quot.sound]

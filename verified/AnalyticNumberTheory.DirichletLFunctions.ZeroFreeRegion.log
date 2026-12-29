@@ -1,0 +1,5 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=AnalyticNumberTheory.DirichletLFunctions.ZeroFreeRegion
+sha256=3d513e4a83e5068d01577a2669c739eb68cae37c59d3859488b75aae0085a2fe
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0

@@ -1,0 +1,6 @@
+/build/
+/recheck/
+__pycache__/
+*.pyc
+/.lake/
+/lake-manifest.json

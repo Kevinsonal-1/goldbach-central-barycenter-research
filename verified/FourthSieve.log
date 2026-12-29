@@ -1,0 +1,12 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=FourthSieve
+sha256=d6b0656cb6fbf4443e4078b60132a04c2db0a0f88e15eb6ab17455aa9b6688b4
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Weigh.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Weigh.medium_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Weigh.Plane.diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Weigh.force_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Weigh.short_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Weigh.tail_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Weigh.thin_lower' depends on axioms: [propext, Classical.choice, Quot.sound]

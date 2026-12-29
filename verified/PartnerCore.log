@@ -1,0 +1,21 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=PartnerCore
+sha256=a7f61048f7c58606217a0225fc9d38ebf9a0a3f10aee301a9e02dc4d3f86540e
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.PartnerCore.square_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.PartnerCore.shared_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.PartnerCore.edge_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.PartnerCore.prune' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.PartnerCore.hereditary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.PartnerCore.core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.PartnerCore.candidates_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.PartnerCore.working_mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.PartnerCore.working_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.PartnerCore.working_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.PartnerCore.hidden_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.PartnerCore.enough_partners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.PartnerCore.reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.PartnerCore.connect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.PartnerCore.partner_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.PartnerCore.progression_core' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,9 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=ClaimDescent
+sha256=56251b79d60bfca8d07e3a88d95e8a83574d48074b385e91c7dc6c06974b9406
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.central_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.goldbach_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.central_of_claim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.goldbach_of_claim' depends on axioms: [propext, Classical.choice, Quot.sound]

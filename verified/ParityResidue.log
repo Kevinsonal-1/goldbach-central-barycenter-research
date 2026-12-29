@@ -1,0 +1,8 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=ParityResidue
+sha256=ea6c3d86093dc5ac94a49c8ff9aad81acb3e8a8cd06aa9cb4585521432d98bbe
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Parity.semiprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.both_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Parity.no_residue_rule' depends on axioms: [propext, Classical.choice, Quot.sound]

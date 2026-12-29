@@ -1,0 +1,14 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=ChenSignal
+sha256=9ae8c7ce71b6dc9f0d369efd12ad88f8c4a00507f4046005b1f6e11838addc7e
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.Chen.smooth_atTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.Smooth.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.Smooth.empty_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.Smooth.arg_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.down_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.score_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.margin_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.gap_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.Chen.signal' depends on axioms: [propext, Classical.choice, Quot.sound]

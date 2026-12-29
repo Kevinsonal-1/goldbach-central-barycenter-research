@@ -1,0 +1,8 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=RowTest
+sha256=5491900caf7b10e4aa5d1d0ad3b6f0a1236a99314bb72729260422af9553122d
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.RowEight.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowEight.squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.RowEight.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]

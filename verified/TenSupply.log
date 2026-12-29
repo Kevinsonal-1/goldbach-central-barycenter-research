@@ -1,0 +1,7 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+module=TenSupply
+sha256=068a7ba092d9122cd47c1ee938d8117ed6a03ad5c1f0952cbb2d3dc3206d9161
+options=-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+exit=0
+'Barycenter.ShiftMatrix.weighted_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Barycenter.ShiftMatrix.extra_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
